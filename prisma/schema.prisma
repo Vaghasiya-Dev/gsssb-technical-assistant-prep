@@ -1,0 +1,525 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum SyllabusPart {
+  PART_A
+  PART_B
+}
+
+enum SyllabusNodeType {
+  PART
+  TOPIC
+  SUBTOPIC
+  DETAIL
+}
+
+enum ProgressStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  NEEDS_REVISION
+}
+
+enum AttendanceStatus {
+  PRESENT
+  PARTIAL
+  ABSENT
+  HOLIDAY
+}
+
+enum TargetStatus {
+  PENDING
+  PARTIAL
+  COMPLETED
+  RESCHEDULED
+}
+
+enum FriendRequestStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+  CANCELLED
+}
+
+enum ChallengeStatus {
+  INVITED
+  ACTIVE
+  COMPLETED
+  DECLINED
+}
+
+enum ChallengeMetric {
+  STUDY_MINUTES
+  COMPLETED_SUBTOPICS
+  STUDY_DAYS
+  REVISIONS
+  TARGETS
+}
+
+enum VerificationKind {
+  EMAIL
+  PASSWORD_RESET
+}
+
+model User {
+  id                     String                 @id @default(cuid())
+  email                  String                 @unique
+  username               String                 @unique
+  fullName               String
+  passwordHash           String
+  emailVerifiedAt        DateTime?
+  createdAt              DateTime               @default(now())
+  updatedAt              DateTime               @updatedAt
+  profile                UserProfile?
+  privacy                UserPrivacySettings?
+  sessions               Session[]
+  verificationTokens     VerificationToken[]
+  topicProgress          UserTopicProgress[]
+  dailyPlans             UserDailyPlan[]
+  customTargets          UserCustomTarget[]
+  attendance             Attendance[]
+  studySessions          StudySession[]
+  revisions              Revision[]
+  revisionHistory        RevisionHistory[]
+  mockTests              MockTest[]
+  topicPerformance       TopicPerformance[]
+  sentFriendRequests     FriendRequest[]        @relation("FriendRequestSender")
+  receivedFriendRequests FriendRequest[]        @relation("FriendRequestRecipient")
+  friendshipsA           Friendship[]           @relation("FriendshipUserA")
+  friendshipsB           Friendship[]           @relation("FriendshipUserB")
+  blocksSent             UserBlock[]            @relation("Blocker")
+  blocksReceived         UserBlock[]            @relation("Blocked")
+  activities             UserActivity[]
+  reactions              ActivityReaction[]
+  notifications          Notification[]
+  createdChallenges      StudyChallenge[]       @relation("ChallengeCreator")
+  challengeParticipants  ChallengeParticipant[]
+  achievements           UserAchievement[]
+  studyNotes             StudyNote[]
+
+  @@index([createdAt])
+}
+
+model RateLimitBucket {
+  key       String   @id
+  attempts  Int      @default(0)
+  resetAt   DateTime
+  updatedAt DateTime @updatedAt
+
+  @@index([resetAt])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+  @@index([expiresAt])
+}
+
+model VerificationToken {
+  id        String           @id @default(cuid())
+  userId    String
+  kind      VerificationKind
+  tokenHash String           @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime         @default(now())
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, kind, expiresAt])
+}
+
+model UserProfile {
+  id               String   @id @default(cuid())
+  userId           String   @unique
+  avatarUrl        String?
+  bio              String?  @db.VarChar(500)
+  preparationGoal  String?  @db.VarChar(500)
+  examName         String   @default("GSSSB Technical Assistant (Class-3)")
+  preparationStart DateTime @default(now()) @db.Date
+  visibility       String   @default("FRIENDS")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model UserPrivacySettings {
+  id                     String   @id @default(cuid())
+  userId                 String   @unique
+  profilePublic          Boolean  @default(false)
+  showAttendance         Boolean  @default(true)
+  showStudyHours         Boolean  @default(true)
+  showSyllabusProgress   Boolean  @default(true)
+  showMockResults        Boolean  @default(false)
+  showAchievements       Boolean  @default(true)
+  showActivityFeed       Boolean  @default(true)
+  allowFriendRequests    Boolean  @default(true)
+  allowMotivationalNotes Boolean  @default(true)
+  notifyFriendRequests   Boolean  @default(true)
+  notifyAchievements     Boolean  @default(true)
+  notifyChallengeInvites Boolean  @default(true)
+  notifyDailyTargets     Boolean  @default(true)
+  notifyOverdueRevisions Boolean  @default(true)
+  notifyMotivational     Boolean  @default(true)
+  updatedAt              DateTime @updatedAt
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model SyllabusNode {
+  id              String              @id
+  part            SyllabusPart
+  type            SyllabusNodeType
+  title           String
+  description     String?
+  order           Int
+  parentId        String?
+  createdAt       DateTime            @default(now())
+  parent          SyllabusNode?       @relation("SyllabusTree", fields: [parentId], references: [id], onDelete: Cascade)
+  children        SyllabusNode[]      @relation("SyllabusTree")
+  progress        UserTopicProgress[]
+  sessions        StudySession[]
+  revisions       Revision[]
+  revisionHistory RevisionHistory[]
+  performance     TopicPerformance[]
+  roadmapDays     RoadmapDayTopic[]
+
+  @@index([part, type, order])
+  @@index([parentId, order])
+}
+
+model UserTopicProgress {
+  id                   String         @id @default(cuid())
+  userId               String
+  nodeId               String
+  status               ProgressStatus @default(NOT_STARTED)
+  difficulty           Int?
+  priority             Int            @default(3)
+  notes                String?        @db.Text
+  firstStudiedAt       DateTime?
+  lastStudiedAt        DateTime?
+  revisionCount        Int            @default(0)
+  practiceScore        Float?
+  completionPercentage Int            @default(0)
+  completedAt          DateTime?
+  createdAt            DateTime       @default(now())
+  updatedAt            DateTime       @updatedAt
+  user                 User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  node                 SyllabusNode   @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, nodeId])
+  @@index([userId, status])
+  @@index([nodeId, status])
+}
+
+model RoadmapDay {
+  date           DateTime          @id @db.Date
+  weekNumber     Int
+  title          String
+  objective      String            @db.Text
+  plannedMinutes Int
+  createdAt      DateTime          @default(now())
+  topics         RoadmapDayTopic[]
+  userPlans      UserDailyPlan[]
+
+  @@index([weekNumber, date])
+}
+
+model RoadmapDayTopic {
+  dayDate DateTime     @db.Date
+  nodeId  String
+  day     RoadmapDay   @relation(fields: [dayDate], references: [date], onDelete: Cascade)
+  node    SyllabusNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+
+  @@id([dayDate, nodeId])
+  @@index([nodeId, dayDate])
+}
+
+model UserDailyPlan {
+  id            String       @id @default(cuid())
+  userId        String
+  dayDate       DateTime     @db.Date
+  status        TargetStatus @default(PENDING)
+  completedAt   DateTime?
+  actualMinutes Int          @default(0)
+  notes         String?      @db.Text
+  rescheduledTo DateTime?    @db.Date
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  user          User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  day           RoadmapDay   @relation(fields: [dayDate], references: [date], onDelete: Cascade)
+
+  @@unique([userId, dayDate])
+  @@index([userId, status, dayDate])
+  @@index([userId, rescheduledTo])
+}
+
+model UserCustomTarget {
+  id             String       @id @default(cuid())
+  userId         String
+  title          String       @db.VarChar(300)
+  scheduledDate  DateTime     @db.Date
+  originalDate   DateTime?    @db.Date
+  status         TargetStatus @default(PENDING)
+  plannedMinutes Int          @default(30)
+  actualMinutes  Int          @default(0)
+  notes          String?      @db.Text
+  completedAt    DateTime?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, scheduledDate, status])
+}
+
+model Attendance {
+  id        String           @id @default(cuid())
+  userId    String
+  date      DateTime         @db.Date
+  status    AttendanceStatus
+  notes     String?          @db.Text
+  createdAt DateTime         @default(now())
+  updatedAt DateTime         @updatedAt
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, date])
+  @@index([userId, date, status])
+}
+
+model StudySession {
+  id              String        @id @default(cuid())
+  userId          String
+  nodeId          String?
+  startedAt       DateTime
+  endedAt         DateTime?
+  durationSeconds Int           @default(0)
+  status          String        @default("RUNNING")
+  notes           String?       @db.Text
+  isPomodoro      Boolean       @default(false)
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  node            SyllabusNode? @relation(fields: [nodeId], references: [id], onDelete: SetNull)
+
+  @@index([userId, startedAt])
+  @@index([userId, status])
+}
+
+model Revision {
+  id            String            @id @default(cuid())
+  userId        String
+  nodeId        String
+  scheduledFor  DateTime          @db.Date
+  intervalDays  Int
+  completedAt   DateTime?
+  status        String            @default("PENDING")
+  notes         String?           @db.Text
+  practiceScore Float?
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  node          SyllabusNode      @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  history       RevisionHistory[]
+
+  @@unique([userId, nodeId, intervalDays, scheduledFor])
+  @@index([userId, status, scheduledFor])
+}
+
+model RevisionHistory {
+  id            String       @id @default(cuid())
+  userId        String
+  revisionId    String?
+  nodeId        String
+  completedAt   DateTime     @default(now())
+  notes         String?      @db.Text
+  practiceScore Float?
+  user          User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  revision      Revision?    @relation(fields: [revisionId], references: [id], onDelete: SetNull)
+  node          SyllabusNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+
+  @@index([userId, completedAt])
+}
+
+model MockTest {
+  id               String   @id @default(cuid())
+  userId           String
+  name             String   @db.VarChar(200)
+  testDate         DateTime @db.Date
+  testType         String   @default("FULL")
+  totalQuestions   Int      @default(210)
+  correctAnswers   Int
+  incorrectAnswers Int
+  unattempted      Int
+  partAScore       Float
+  partBScore       Float
+  totalScore       Float
+  timeTakenMinutes Int?
+  weakTopics       Json?
+  notes            String?  @db.Text
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, testDate])
+}
+
+model TopicPerformance {
+  id            String       @id @default(cuid())
+  userId        String
+  nodeId        String
+  attempts      Int          @default(0)
+  correct       Int          @default(0)
+  practiceScore Float?
+  updatedAt     DateTime     @updatedAt
+  user          User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  node          SyllabusNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, nodeId])
+  @@index([userId, practiceScore])
+}
+
+model FriendRequest {
+  id          String              @id @default(cuid())
+  senderId    String
+  recipientId String
+  status      FriendRequestStatus @default(PENDING)
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+  sender      User                @relation("FriendRequestSender", fields: [senderId], references: [id], onDelete: Cascade)
+  recipient   User                @relation("FriendRequestRecipient", fields: [recipientId], references: [id], onDelete: Cascade)
+
+  @@unique([senderId, recipientId])
+  @@index([recipientId, status, createdAt])
+  @@index([senderId, status, createdAt])
+}
+
+model Friendship {
+  id        String   @id @default(cuid())
+  userAId   String
+  userBId   String
+  createdAt DateTime @default(now())
+  userA     User     @relation("FriendshipUserA", fields: [userAId], references: [id], onDelete: Cascade)
+  userB     User     @relation("FriendshipUserB", fields: [userBId], references: [id], onDelete: Cascade)
+
+  @@unique([userAId, userBId])
+  @@index([userBId, userAId])
+}
+
+model UserBlock {
+  id        String   @id @default(cuid())
+  blockerId String
+  blockedId String
+  createdAt DateTime @default(now())
+  blocker   User     @relation("Blocker", fields: [blockerId], references: [id], onDelete: Cascade)
+  blocked   User     @relation("Blocked", fields: [blockedId], references: [id], onDelete: Cascade)
+
+  @@unique([blockerId, blockedId])
+  @@index([blockedId, blockerId])
+}
+
+model UserActivity {
+  id        String             @id @default(cuid())
+  userId    String
+  kind      String             @db.VarChar(80)
+  message   String             @db.VarChar(500)
+  metadata  Json?
+  isShared  Boolean            @default(false)
+  createdAt DateTime           @default(now())
+  user      User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reactions ActivityReaction[]
+
+  @@index([userId, isShared, createdAt])
+}
+
+model ActivityReaction {
+  id         String       @id @default(cuid())
+  activityId String
+  userId     String
+  reaction   String       @default("LIKE")
+  createdAt  DateTime     @default(now())
+  activity   UserActivity @relation(fields: [activityId], references: [id], onDelete: Cascade)
+  user       User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([activityId, userId])
+  @@index([userId, createdAt])
+}
+
+model Notification {
+  id        String    @id @default(cuid())
+  userId    String
+  kind      String    @db.VarChar(80)
+  title     String    @db.VarChar(200)
+  message   String    @db.VarChar(500)
+  href      String?
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt, createdAt])
+}
+
+model StudyChallenge {
+  id           String                 @id @default(cuid())
+  creatorId    String
+  title        String                 @db.VarChar(200)
+  description  String?                @db.VarChar(500)
+  metric       ChallengeMetric
+  targetValue  Int
+  startsAt     DateTime               @db.Date
+  endsAt       DateTime               @db.Date
+  createdAt    DateTime               @default(now())
+  creator      User                   @relation("ChallengeCreator", fields: [creatorId], references: [id], onDelete: Cascade)
+  participants ChallengeParticipant[]
+
+  @@index([startsAt, endsAt])
+}
+
+model ChallengeParticipant {
+  id          String          @id @default(cuid())
+  challengeId String
+  userId      String
+  status      ChallengeStatus @default(INVITED)
+  progress    Int             @default(0)
+  joinedAt    DateTime        @default(now())
+  challenge   StudyChallenge  @relation(fields: [challengeId], references: [id], onDelete: Cascade)
+  user        User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([challengeId, userId])
+  @@index([userId, status])
+}
+
+model UserAchievement {
+  id          String   @id @default(cuid())
+  userId      String
+  code        String
+  title       String
+  description String?
+  earnedAt    DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, code])
+  @@index([userId, earnedAt])
+}
+
+model StudyNote {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String   @db.VarChar(200)
+  content   String   @db.Text
+  date      DateTime @db.Date
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, date])
+}

@@ -1,0 +1,4567 @@
+{
+  "metadata": {
+    "advertisement": "456/2026-27",
+    "examQuestions": 210,
+    "examMarks": 210,
+    "studyStartDate": "2026-12-24",
+    "studyEndDate": "2027-03-31",
+    "expectedDays": 98,
+    "counts": {
+      "topics": 18,
+      "subtopics": 142,
+      "details": 376
+    }
+  },
+  "syllabus": {
+    "parts": [
+      {
+        "id": "part-a",
+        "title": "Part A",
+        "code": "PART_A",
+        "type": "PART",
+        "order": 1,
+        "children": [
+          {
+            "id": "part-a-topic-1-reasoning-and-data-interpretation",
+            "title": "Reasoning and Data Interpretation",
+            "type": "TOPIC",
+            "order": 1,
+            "children": [
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-1",
+                "title": "Coding-Decoding",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-2",
+                "title": "Blood Relation",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-3",
+                "title": "Problems on Age and Height",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-4",
+                "title": "Direction Knowledge",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-5",
+                "title": "Clock and Calendar",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-6",
+                "title": "Venn Diagram",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-7",
+                "title": "Rank and Position",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-8",
+                "title": "Arithmetic Progression",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-9",
+                "title": "Logical Sequence of Words",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-10",
+                "title": "Insert the missing character",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-11",
+                "title": "Word, numerical and general analogy",
+                "type": "SUBTOPIC",
+                "order": 11,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-12",
+                "title": "Picture-based general logical questions (visual reasoning)",
+                "type": "SUBTOPIC",
+                "order": 12,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-13",
+                "title": "Probability",
+                "type": "SUBTOPIC",
+                "order": 13,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-14",
+                "title": "Data Interpretation (charts, graphs and tables) and Data Sufficiency",
+                "type": "SUBTOPIC",
+                "order": 14,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-15",
+                "title": "Symmetry",
+                "type": "SUBTOPIC",
+                "order": 15,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-16",
+                "title": "Mathematical operations",
+                "type": "SUBTOPIC",
+                "order": 16,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-17",
+                "title": "Mathematical modelling",
+                "type": "SUBTOPIC",
+                "order": 17,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-18",
+                "title": "Proofs in mathematics",
+                "type": "SUBTOPIC",
+                "order": 18,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-19",
+                "title": "Logical and mathematical analytical ability",
+                "type": "SUBTOPIC",
+                "order": 19,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-1-reasoning-and-data-interpretation-subtopic-20",
+                "title": "Statement and prediction",
+                "type": "SUBTOPIC",
+                "order": 20,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-a-topic-2-quantitative-aptitude",
+            "title": "Quantitative Aptitude",
+            "type": "TOPIC",
+            "order": 2,
+            "children": [
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-1",
+                "title": "Number system",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-2",
+                "title": "LCM and HCF",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-3",
+                "title": "Percentage and partnership",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-4",
+                "title": "Profit and loss",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-5",
+                "title": "Simple and compound interest",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-6",
+                "title": "Ratio and proportion",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-7",
+                "title": "Time and work, wages and chain rule",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-8",
+                "title": "Time, speed and distance",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-9",
+                "title": "Average, mean, mode and median",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-10",
+                "title": "Brackets and expansions",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-11",
+                "title": "Squares and square roots, cubes and cube roots, exponents",
+                "type": "SUBTOPIC",
+                "order": 11,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-12",
+                "title": "Polynomials and factorisation",
+                "type": "SUBTOPIC",
+                "order": 12,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-13",
+                "title": "Pair of linear equations in two variables and quadratic equations",
+                "type": "SUBTOPIC",
+                "order": 13,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-14",
+                "title": "Area, surface area and volume",
+                "type": "SUBTOPIC",
+                "order": 14,
+                "children": [
+                  {
+                    "id": "part-a-topic-2-quantitative-aptitude-subtopic-14-detail-1",
+                    "title": "Square, rectangle, triangle, circle",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-a-topic-2-quantitative-aptitude-subtopic-14-detail-2",
+                    "title": "Cube, cuboid, cylinder, cone, hemisphere and sphere",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-a-topic-2-quantitative-aptitude-subtopic-15",
+                "title": "Coordinate geometry and trigonometry",
+                "type": "SUBTOPIC",
+                "order": 15,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-a-topic-3-constitution-of-india",
+            "title": "Constitution of India",
+            "type": "TOPIC",
+            "order": 3,
+            "children": [
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-1",
+                "title": "Concept of political science",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-2",
+                "title": "Preamble of the Constitution",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-3",
+                "title": "Fundamental values of democracy, nationalism and secularism; rights and citizenship",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-4",
+                "title": "Indian Constitution: framing and characteristics",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-5",
+                "title": "Fundamental rights, duties and Directive Principles of State Policy",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-6",
+                "title": "Legislature, executive and judiciary in India at Union and State levels",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-7",
+                "title": "Government at local level: local self-government institutions",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-8",
+                "title": "Nature of the party system in India",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-9",
+                "title": "Elections in India",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-10",
+                "title": "Indian democracy: challenges and response",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              },
+              {
+                "id": "part-a-topic-3-constitution-of-india-subtopic-11",
+                "title": "Development and democracy",
+                "type": "SUBTOPIC",
+                "order": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-a-topic-4-current-affairs",
+            "title": "Current Affairs",
+            "type": "TOPIC",
+            "order": 4,
+            "children": [
+              {
+                "id": "part-a-topic-4-current-affairs-subtopic-1",
+                "title": "Current events of state, national and international importance",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-a-topic-5-comprehension",
+            "title": "Comprehension",
+            "type": "TOPIC",
+            "order": 5,
+            "children": [
+              {
+                "id": "part-a-topic-5-comprehension-subtopic-1",
+                "title": "Comprehension, interpretation and inference skills",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-a-topic-5-comprehension-subtopic-1-detail-1",
+                    "title": "Gujarati comprehension",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-a-topic-5-comprehension-subtopic-1-detail-2",
+                    "title": "English comprehension",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-a-topic-5-comprehension-subtopic-1-detail-3",
+                    "title": "Paragraph or statement-and-assertion questions",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-b",
+        "title": "Part B",
+        "code": "PART_B",
+        "type": "PART",
+        "order": 2,
+        "children": [
+          {
+            "id": "part-b-topic-1-programming-and-data-structures",
+            "title": "Programming and Data Structures",
+            "type": "TOPIC",
+            "order": 1,
+            "children": [
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-1",
+                "title": "Programming concepts",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-1",
+                    "title": "Fundamentals",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-2",
+                    "title": "Control structures",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-3",
+                    "title": "Functions and modular programming",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-4",
+                    "title": "Arrays and strings",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-5",
+                    "title": "Object-Oriented Programming concepts",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-6",
+                    "title": "Exception handling",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-1-detail-7",
+                    "title": "Programming best practices",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-2",
+                "title": "Data structures",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-1",
+                    "title": "Recursion",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-2",
+                    "title": "Arrays",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-3",
+                    "title": "Stacks",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-4",
+                    "title": "Queues",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-5",
+                    "title": "Linked lists",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-6",
+                    "title": "Trees",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-7",
+                    "title": "Binary search trees",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-8",
+                    "title": "Binary heaps",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-2-detail-9",
+                    "title": "Graphs",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-3",
+                "title": "Searching, sorting and hashing algorithms",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-4",
+                "title": "Time and space complexity",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-4-detail-1",
+                    "title": "Big-O notation",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-5",
+                "title": "Basic dynamic programming",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-1-programming-and-data-structures-subtopic-6",
+                "title": "Basic design patterns",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-6-detail-1",
+                    "title": "Singleton",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-1-programming-and-data-structures-subtopic-6-detail-2",
+                    "title": "Factory",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-2-software-engineering",
+            "title": "Software Engineering",
+            "type": "TOPIC",
+            "order": 2,
+            "children": [
+              {
+                "id": "part-b-topic-2-software-engineering-subtopic-1",
+                "title": "Software engineering fundamentals, SDLC and process models",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-1",
+                    "title": "Software requirements: techniques, types and SRS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-2",
+                    "title": "Software architecture design",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-3",
+                    "title": "Project management",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-4",
+                    "title": "Software quality assurance",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-5",
+                    "title": "Testing",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-6",
+                    "title": "Configuration and version management",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-7",
+                    "title": "Maintenance",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-8",
+                    "title": "DevOps and CI/CD",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-1-detail-9",
+                    "title": "Emerging practices",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-2-software-engineering-subtopic-2",
+                "title": "UML diagrams",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-2-detail-1",
+                    "title": "Use-case diagram",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-2-detail-2",
+                    "title": "Class diagram",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-2-software-engineering-subtopic-2-detail-3",
+                    "title": "Sequence diagram",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-2-software-engineering-subtopic-3",
+                "title": "Agile Scrum basics",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-2-software-engineering-subtopic-4",
+                "title": "Git and GitHub workflow",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-2-software-engineering-subtopic-5",
+                "title": "Secure SDLC (SSDLC)",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-3-application-development",
+            "title": "Application Development",
+            "type": "TOPIC",
+            "order": 3,
+            "children": [
+              {
+                "id": "part-b-topic-3-application-development-subtopic-1",
+                "title": "Web technologies",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-1-detail-1",
+                    "title": "Fundamentals",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-1-detail-2",
+                    "title": "Front-end development",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-1-detail-3",
+                    "title": "Back-end development",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-1-detail-4",
+                    "title": "API development and integration",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-2",
+                "title": "UI/UX design",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-3",
+                "title": "Cloud and modern application development",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-3-detail-1",
+                    "title": "Cloud-based application hosting",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-3-detail-2",
+                    "title": "Microservices",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-3-detail-3",
+                    "title": "Docker and containerization",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-3-detail-4",
+                    "title": "Serverless computing",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-4",
+                "title": "Mobile platforms",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-4-detail-1",
+                    "title": "Flutter",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-3-application-development-subtopic-4-detail-2",
+                    "title": "React Native",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-5",
+                "title": "REST versus GraphQL",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-6",
+                "title": "Authentication using JWT/OAuth",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-3-application-development-subtopic-7",
+                "title": "Progressive Web Apps (PWA)",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-4-databases",
+            "title": "Databases",
+            "type": "TOPIC",
+            "order": 4,
+            "children": [
+              {
+                "id": "part-b-topic-4-databases-subtopic-1",
+                "title": "Database fundamentals",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-1-detail-1",
+                    "title": "DBMS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-1-detail-2",
+                    "title": "RDBMS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-1-detail-3",
+                    "title": "Relational and NoSQL databases",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-1-detail-4",
+                    "title": "SQL and SQL versus NoSQL",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-2",
+                "title": "Database design",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-2-detail-1",
+                    "title": "Schema design",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-2-detail-2",
+                    "title": "Data modelling",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-2-detail-3",
+                    "title": "Relationships",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-2-detail-4",
+                    "title": "Normalisation",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-3",
+                "title": "Relational database concepts",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-3-detail-1",
+                    "title": "Tables",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-3-detail-2",
+                    "title": "Keys",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-3-detail-3",
+                    "title": "Constraints",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-3-detail-4",
+                    "title": "Indexes",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-3-detail-5",
+                    "title": "Integrity",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-4",
+                "title": "Structured Query Language",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-1",
+                    "title": "DDL",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-2",
+                    "title": "DML",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-3",
+                    "title": "DCL",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-4",
+                    "title": "TCL",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-5",
+                    "title": "Queries",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-6",
+                    "title": "Joins",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-7",
+                    "title": "Views",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-4-detail-8",
+                    "title": "SQL functions",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-5",
+                "title": "Database programming",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-5-detail-1",
+                    "title": "Stored procedures",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-5-detail-2",
+                    "title": "Functions",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-5-detail-3",
+                    "title": "Triggers",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-5-detail-4",
+                    "title": "Cursors",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-5-detail-5",
+                    "title": "Transactions",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-6",
+                "title": "Database administration",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-6-detail-1",
+                    "title": "Database security",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-6-detail-2",
+                    "title": "Backup and recovery",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-6-detail-3",
+                    "title": "Performance optimisation",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-6-detail-4",
+                    "title": "Database management",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-4-databases-subtopic-7",
+                "title": "Database theory and optimisation",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-7-detail-1",
+                    "title": "ACID properties",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-7-detail-2",
+                    "title": "CAP theorem",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-7-detail-3",
+                    "title": "Database indexing strategies",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-4-databases-subtopic-7-detail-4",
+                    "title": "Query optimisation basics",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-5-hardware-and-software-licenses",
+            "title": "Hardware and Software Licenses",
+            "type": "TOPIC",
+            "order": 5,
+            "children": [
+              {
+                "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-1",
+                "title": "Software licensing basics",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-1-detail-1",
+                    "title": "Software license types",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-1-detail-2",
+                    "title": "End User License Agreement (EULA)",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-2",
+                "title": "Open-source software",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-2-detail-1",
+                    "title": "GNU GPL",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-2-detail-2",
+                    "title": "MIT license",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-2-detail-3",
+                    "title": "Apache license",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-3",
+                "title": "Hardware",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-3-detail-1",
+                    "title": "Warranty",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-3-detail-2",
+                    "title": "AMC",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-4",
+                "title": "Hardware lifecycle",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-4-detail-1",
+                    "title": "BIOS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-5-hardware-and-software-licenses-subtopic-4-detail-2",
+                    "title": "UEFI",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-6-computer-networks",
+            "title": "Computer Networks",
+            "type": "TOPIC",
+            "order": 6,
+            "children": [
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-1",
+                "title": "Fundamentals of computer networks",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-1",
+                    "title": "Network types",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-2",
+                    "title": "Topologies",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-3",
+                    "title": "Network components",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-4",
+                    "title": "NIC",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-5",
+                    "title": "Switch",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-6",
+                    "title": "Router",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-7",
+                    "title": "Hub",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-8",
+                    "title": "Modem",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-9",
+                    "title": "Wi-Fi",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-10",
+                    "title": "Gateway",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-11",
+                    "title": "Repeater",
+                    "type": "DETAIL",
+                    "order": 11,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-12",
+                    "title": "Bridge",
+                    "type": "DETAIL",
+                    "order": 12,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-1-detail-13",
+                    "title": "Firewall",
+                    "type": "DETAIL",
+                    "order": 13,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-2",
+                "title": "Network transmission",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-1",
+                    "title": "Wired and wireless communication",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-2",
+                    "title": "Twisted pair",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-3",
+                    "title": "Coaxial cable",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-4",
+                    "title": "Optical fiber",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-5",
+                    "title": "Bandwidth",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-2-detail-6",
+                    "title": "Data transmission",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-3",
+                "title": "IP addressing and internet basics",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-4",
+                "title": "Network models and protocols",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-1",
+                    "title": "OSI model",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-2",
+                    "title": "DNS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-3",
+                    "title": "DHCP",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-4",
+                    "title": "NAT",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-5",
+                    "title": "VLAN",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-6",
+                    "title": "IPv6",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-4-detail-7",
+                    "title": "QoS",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-5",
+                "title": "Internet and web services",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-1",
+                    "title": "Internet",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-2",
+                    "title": "Intranet",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-3",
+                    "title": "Extranet",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-4",
+                    "title": "Web browsers",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-5",
+                    "title": "Web servers",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-6",
+                    "title": "Email services",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-5-detail-7",
+                    "title": "VPN",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-6",
+                "title": "Emerging networking technologies",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-6-detail-1",
+                    "title": "Internet of Things",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-6-detail-2",
+                    "title": "5G",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-6-detail-3",
+                    "title": "Software-Defined Networking",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-6-detail-4",
+                    "title": "Network virtualization",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-7",
+                "title": "Cellular technologies",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-7-detail-1",
+                    "title": "3G",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-7-detail-2",
+                    "title": "4G",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-7-detail-3",
+                    "title": "GSM",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-7-detail-4",
+                    "title": "CDMA",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-6-computer-networks-subtopic-7-detail-5",
+                    "title": "5G",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-8",
+                "title": "Common network standards",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-6-computer-networks-subtopic-9",
+                "title": "Wireless communication standards",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-7-data-analytics",
+            "title": "Data Analytics",
+            "type": "TOPIC",
+            "order": 7,
+            "children": [
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-1",
+                "title": "Data analytics basics",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-1-detail-1",
+                    "title": "Structured, semi-structured and unstructured data",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-1-detail-2",
+                    "title": "Data analytics lifecycle",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-1-detail-3",
+                    "title": "Applications in e-Governance",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-2",
+                "title": "Data analysis fundamentals",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-2-detail-1",
+                    "title": "Descriptive analytics",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-2-detail-2",
+                    "title": "Diagnostic analytics",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-2-detail-3",
+                    "title": "Predictive analytics",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-2-detail-4",
+                    "title": "Prescriptive analytics",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-2-detail-5",
+                    "title": "Basic statistical measures",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-3",
+                "title": "Data warehousing and OLAP",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-3-detail-1",
+                    "title": "Data warehouse",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-3-detail-2",
+                    "title": "OLTP versus OLAP",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-3-detail-3",
+                    "title": "Data cubes",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-3-detail-4",
+                    "title": "Star, snowflake and fact constellation models",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-4",
+                "title": "Data mining basics and techniques",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-5",
+                "title": "Business intelligence concepts",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-5-detail-1",
+                    "title": "Decision Support Systems",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-5-detail-2",
+                    "title": "MIS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-6",
+                "title": "Big Data and analytics",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-6-detail-1",
+                    "title": "5Vs",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-6-detail-2",
+                    "title": "Data lakes",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-6-detail-3",
+                    "title": "Data warehouses",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-6-detail-4",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-7-data-analytics-subtopic-7",
+                "title": "Other analytics concepts",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-7-detail-1",
+                    "title": "ETL versus ELT",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-7-detail-2",
+                    "title": "Data visualisation",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-7-data-analytics-subtopic-7-detail-3",
+                    "title": "Data governance",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-8-data-centre",
+            "title": "Data Centre",
+            "type": "TOPIC",
+            "order": 8,
+            "children": [
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-1",
+                "title": "Data/network storage and management",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-2",
+                "title": "Storage technologies",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-2-detail-1",
+                    "title": "DAS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-2-detail-2",
+                    "title": "NAS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-2-detail-3",
+                    "title": "SAN",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-3",
+                "title": "Backup, recovery and data lifecycle management",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-4",
+                "title": "High availability and disaster recovery",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-1",
+                    "title": "HA",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-2",
+                    "title": "Fault tolerance",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-3",
+                    "title": "BCP",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-4",
+                    "title": "DR",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-5",
+                    "title": "RPO",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-4-detail-6",
+                    "title": "RTO",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-5",
+                "title": "Virtualization",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-5-detail-1",
+                    "title": "Server, storage and network virtualization",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-5-detail-2",
+                    "title": "Virtual machines",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-5-detail-3",
+                    "title": "Hypervisors",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-6",
+                "title": "Cloud computing",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-1",
+                    "title": "IaaS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-2",
+                    "title": "PaaS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-3",
+                    "title": "SaaS",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-4",
+                    "title": "Public cloud",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-5",
+                    "title": "Private cloud",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-6",
+                    "title": "Hybrid cloud",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-7",
+                    "title": "Multi-cloud",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-6-detail-8",
+                    "title": "Benefits and challenges",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-7",
+                "title": "Government community cloud",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-7-detail-1",
+                    "title": "MeghRaj/GI Cloud",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-7-detail-2",
+                    "title": "Data sovereignty",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-8",
+                "title": "Cloud platforms and technologies",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-8-detail-1",
+                    "title": "AWS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-8-detail-2",
+                    "title": "Microsoft Azure",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-8-detail-3",
+                    "title": "GCP",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-8-detail-4",
+                    "title": "OpenStack",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-8-detail-5",
+                    "title": "VMware",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-9",
+                "title": "Emerging data centre trends",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": [
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-9-detail-1",
+                    "title": "Edge computing",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-9-detail-2",
+                    "title": "Green data centres",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-9-detail-3",
+                    "title": "AI in data centre operations",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-8-data-centre-subtopic-9-detail-4",
+                    "title": "Software-Defined Data Centre (SDDC)",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-8-data-centre-subtopic-10",
+                "title": "Network storage types and Government Community Cloud (GCC) services",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-9-cyber-security-and-network-security",
+            "title": "Cyber Security and Network Security",
+            "type": "TOPIC",
+            "order": 9,
+            "children": [
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1",
+                "title": "Cyber security fundamentals",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1-detail-1",
+                    "title": "CIA principles",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1-detail-2",
+                    "title": "Threats",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1-detail-3",
+                    "title": "Vulnerabilities",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1-detail-4",
+                    "title": "Risks",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-1-detail-5",
+                    "title": "Security concepts",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2",
+                "title": "Cyber threats and attacks",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-1",
+                    "title": "Malware",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-2",
+                    "title": "Ransomware",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-3",
+                    "title": "Phishing",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-4",
+                    "title": "Social engineering",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-5",
+                    "title": "Botnets",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-6",
+                    "title": "DDoS",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-2-detail-7",
+                    "title": "Password attacks",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3",
+                "title": "Data and network security",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-1",
+                    "title": "Encryption",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-2",
+                    "title": "Hashing",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-3",
+                    "title": "IAM/IDAM",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-4",
+                    "title": "Authentication",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-5",
+                    "title": "Authorisation",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-6",
+                    "title": "MFA/2FA",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-7",
+                    "title": "Access control",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-8",
+                    "title": "Firewalls",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-9",
+                    "title": "IDS/IPS",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-10",
+                    "title": "VPN",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-11",
+                    "title": "Endpoint security",
+                    "type": "DETAIL",
+                    "order": 11,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-12",
+                    "title": "Wi-Fi security",
+                    "type": "DETAIL",
+                    "order": 12,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-3-detail-13",
+                    "title": "Zero Trust security",
+                    "type": "DETAIL",
+                    "order": 13,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4",
+                "title": "Security operations and incident management",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-1",
+                    "title": "SOC",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-2",
+                    "title": "SIEM",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-3",
+                    "title": "Incident response",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-4",
+                    "title": "Digital forensics",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-5",
+                    "title": "VAPT",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-4-detail-6",
+                    "title": "Ethical hacking",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5",
+                "title": "Cyber security governance",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-1",
+                    "title": "CERT-In",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-2",
+                    "title": "NIC-CERT",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-3",
+                    "title": "NCCC",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-4",
+                    "title": "NCIIPC",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-5",
+                    "title": "Cyber Swachhta Kendra",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-6",
+                    "title": "I4C",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-7",
+                    "title": "Cyber Surakshit Bharat",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-5-detail-8",
+                    "title": "National cyber security frameworks",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-6",
+                "title": "Cyber laws and compliance",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-6-detail-1",
+                    "title": "IT Act, 2000",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-6-detail-2",
+                    "title": "DPDP Act",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-6-detail-3",
+                    "title": "National Cyber Security Policy",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-6-detail-4",
+                    "title": "International cyber security frameworks",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7",
+                "title": "Cyber security best practices",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-1",
+                    "title": "IAM",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-2",
+                    "title": "Password management",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-3",
+                    "title": "Email and internet security",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-4",
+                    "title": "Secure remote access",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-5",
+                    "title": "Mobile security",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-6",
+                    "title": "Cyber hygiene",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-7",
+                    "title": "Security awareness",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-8",
+                    "title": "KPIs",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-7-detail-9",
+                    "title": "Digital certificates",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8",
+                "title": "Data centre security",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-1",
+                    "title": "IAM",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-2",
+                    "title": "Encryption",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-3",
+                    "title": "Network security fundamentals",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-4",
+                    "title": "Zero Trust architecture",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-5",
+                    "title": "Monitoring",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-6",
+                    "title": "Logging",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-8-detail-7",
+                    "title": "Auditing",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9",
+                "title": "Secure development and PKI",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": [
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9-detail-1",
+                    "title": "OWASP Top 10",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9-detail-2",
+                    "title": "Secure coding practices",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9-detail-3",
+                    "title": "PKI architecture",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9-detail-4",
+                    "title": "Digital certificates",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-9-cyber-security-and-network-security-subtopic-9-detail-5",
+                    "title": "Security awareness lifecycle",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-10-e-governance",
+            "title": "e-Governance",
+            "type": "TOPIC",
+            "order": 10,
+            "children": [
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-1",
+                "title": "e-Governance fundamentals",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-1-detail-1",
+                    "title": "Concept, objectives and benefits",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-1-detail-2",
+                    "title": "Principles of good governance",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-1-detail-3",
+                    "title": "Digital transformation",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-1-detail-4",
+                    "title": "Digital India Programme",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-1-detail-5",
+                    "title": "e-Governance service delivery framework",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-2",
+                "title": "e-Governance models",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-2-detail-1",
+                    "title": "G2G",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-2-detail-2",
+                    "title": "G2C",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-2-detail-3",
+                    "title": "G2B",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-2-detail-4",
+                    "title": "G2E",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-2-detail-5",
+                    "title": "B2C",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-3",
+                "title": "Digital government platforms and interoperability",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-3-detail-1",
+                    "title": "APIs and API gateways",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-3-detail-2",
+                    "title": "EDI",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-3-detail-3",
+                    "title": "System interoperability",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-3-detail-4",
+                    "title": "Data exchange and integration",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-3-detail-5",
+                    "title": "Collaborative digital platforms",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-4",
+                "title": "Online service delivery and grievance redressal systems",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-5",
+                "title": "IT governance and service management",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-5-detail-1",
+                    "title": "IT governance principles",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-5-detail-2",
+                    "title": "Government IT/ITeS policies",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-5-detail-3",
+                    "title": "COBIT 2019",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-6",
+                "title": "Smart governance",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-1",
+                    "title": "Smart cities",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-2",
+                    "title": "Smart villages",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-3",
+                    "title": "Digital public services",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-4",
+                    "title": "DPI",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-5",
+                    "title": "e-Health",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-6",
+                    "title": "e-Education",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-7",
+                    "title": "e-Employment",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-8",
+                    "title": "e-Agriculture",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-9",
+                    "title": "GIS applications",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-6-detail-10",
+                    "title": "Citizen-centric service delivery",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-7",
+                "title": "Digital India and public digital infrastructure",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-1",
+                    "title": "UPI",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-2",
+                    "title": "AePS",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-3",
+                    "title": "NETC",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-4",
+                    "title": "Aadhaar",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-5",
+                    "title": "DigiLocker",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-6",
+                    "title": "Entity Locker",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-7",
+                    "title": "eSign",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-8",
+                    "title": "Digital signatures",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-9",
+                    "title": "Digital libraries",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-7-detail-10",
+                    "title": "DPI",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-8",
+                "title": "Open Government Data platform",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-9",
+                "title": "Privacy, data protection and basic concepts",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-10",
+                "title": "Accessibility and inclusive digital services",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-11",
+                "title": "India Enterprise Architecture (IndEA)",
+                "type": "SUBTOPIC",
+                "order": 11,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-10-e-governance-subtopic-12",
+                "title": "Standards and open government policies",
+                "type": "SUBTOPIC",
+                "order": 12,
+                "children": [
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-12-detail-1",
+                    "title": "Metadata and Data Standards (MDDS)",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-12-detail-2",
+                    "title": "Open API policy",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-10-e-governance-subtopic-12-detail-3",
+                    "title": "ServicePlus",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments",
+            "title": "General Awareness of IT/ITeS Initiatives by Gujarat State and Central Governments",
+            "type": "TOPIC",
+            "order": 11,
+            "children": [
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-1",
+                "title": "National e-Governance ecosystem",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-1-detail-1",
+                    "title": "NeGP",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-1-detail-2",
+                    "title": "NeGD",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-1-detail-3",
+                    "title": "MeitY initiatives",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2",
+                "title": "Digital India and national digital initiatives",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-1",
+                    "title": "MMPs",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-2",
+                    "title": "e-Kranti",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-3",
+                    "title": "UMANG",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-4",
+                    "title": "DigiLocker",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-5",
+                    "title": "Aadhaar",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-6",
+                    "title": "e-Sign",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-7",
+                    "title": "API Setu",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-8",
+                    "title": "BharatNet",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-9",
+                    "title": "ONDC",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-2-detail-10",
+                    "title": "MeghRaj/GI Cloud",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3",
+                "title": "Gujarat digital initiatives",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-1",
+                    "title": "Digital Gujarat Portal",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-2",
+                    "title": "eGram Vishwagram",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-3",
+                    "title": "IFMS",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-4",
+                    "title": "SWAGAT",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-5",
+                    "title": "AnyROR",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-6",
+                    "title": "eOlakh",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-7",
+                    "title": "eSarkar",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-8",
+                    "title": "GSWAN",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-9",
+                    "title": "Gujarat State Data Centre",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-10",
+                    "title": "RoW Gujarat Portal",
+                    "type": "DETAIL",
+                    "order": 10,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-11",
+                    "title": "Jan Seva Kendra",
+                    "type": "DETAIL",
+                    "order": 11,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-3-detail-12",
+                    "title": "iKhedut",
+                    "type": "DETAIL",
+                    "order": 12,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-4",
+                "title": "e-Governance policies and programmes",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-4-detail-1",
+                    "title": "Citizen-centric digital services",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-4-detail-2",
+                    "title": "Digital inclusion",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-4-detail-3",
+                    "title": "Service delivery",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-5",
+                "title": "Government IT policies",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-5-detail-1",
+                    "title": "Gujarat IT/ITeS Policy 2022-27",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-5-detail-2",
+                    "title": "Gujarat Science, Technology and Innovation Policy",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-5-detail-3",
+                    "title": "National AI Mission",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-5-detail-4",
+                    "title": "Emerging technology initiatives",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6",
+                "title": "Government IT organisations",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-1",
+                    "title": "MeitY",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-2",
+                    "title": "NIC",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-3",
+                    "title": "NeGD",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-4",
+                    "title": "CERT-In",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-5",
+                    "title": "C-DAC",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-6",
+                    "title": "STPI",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-7",
+                    "title": "DST",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-8",
+                    "title": "DIT",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-11-general-awareness-of-it-ites-initiatives-by-gujarat-state-and-central-governments-subtopic-6-detail-9",
+                    "title": "GIL",
+                    "type": "DETAIL",
+                    "order": 9,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-12-emerging-technologies",
+            "title": "Emerging Technologies",
+            "type": "TOPIC",
+            "order": 12,
+            "children": [
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-1",
+                "title": "Artificial Intelligence",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-1",
+                    "title": "Fundamentals",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-2",
+                    "title": "Types",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-3",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-4",
+                    "title": "AI governance",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-5",
+                    "title": "Responsible AI",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-6",
+                    "title": "AI agents",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-7",
+                    "title": "Agentic AI",
+                    "type": "DETAIL",
+                    "order": 7,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-1-detail-8",
+                    "title": "Explainable AI",
+                    "type": "DETAIL",
+                    "order": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-2",
+                "title": "Generative AI",
+                "type": "SUBTOPIC",
+                "order": 2,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-2-detail-1",
+                    "title": "Large Language Models",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-2-detail-2",
+                    "title": "Prompt engineering",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-2-detail-3",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-2-detail-4",
+                    "title": "Limitations",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-2-detail-5",
+                    "title": "Responsible use",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-3",
+                "title": "Machine learning",
+                "type": "SUBTOPIC",
+                "order": 3,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-3-detail-1",
+                    "title": "Fundamentals",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-3-detail-2",
+                    "title": "Learning techniques",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-3-detail-3",
+                    "title": "Algorithms",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-3-detail-4",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-4",
+                "title": "Blockchain technology",
+                "type": "SUBTOPIC",
+                "order": 4,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-4-detail-1",
+                    "title": "Distributed ledger",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-4-detail-2",
+                    "title": "Smart contracts",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-4-detail-3",
+                    "title": "Consensus mechanisms",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-4-detail-4",
+                    "title": "Cryptography",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-4-detail-5",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-5",
+                "title": "Internet of Things",
+                "type": "SUBTOPIC",
+                "order": 5,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-5-detail-1",
+                    "title": "Architecture",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-5-detail-2",
+                    "title": "Sensors",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-5-detail-3",
+                    "title": "Communication protocols",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-5-detail-4",
+                    "title": "Edge computing",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-5-detail-5",
+                    "title": "Smart applications",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-6",
+                "title": "High Performance Computing and supercomputing",
+                "type": "SUBTOPIC",
+                "order": 6,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-6-detail-1",
+                    "title": "Concepts",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-6-detail-2",
+                    "title": "National Supercomputing Mission",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-6-detail-3",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-7",
+                "title": "Quantum computing",
+                "type": "SUBTOPIC",
+                "order": 7,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-1",
+                    "title": "Fundamentals",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-2",
+                    "title": "Qubits",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-3",
+                    "title": "Quantum communication",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-4",
+                    "title": "Quantum cryptography",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-5",
+                    "title": "National Quantum Mission",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-7-detail-6",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-8",
+                "title": "Spatial computing",
+                "type": "SUBTOPIC",
+                "order": 8,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-1",
+                    "title": "GIS",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-2",
+                    "title": "Digital twins",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-3",
+                    "title": "Augmented Reality",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-4",
+                    "title": "Virtual Reality",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-5",
+                    "title": "Mixed Reality",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-8-detail-6",
+                    "title": "Applications",
+                    "type": "DETAIL",
+                    "order": 6,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-9",
+                "title": "Emerging digital technologies",
+                "type": "SUBTOPIC",
+                "order": 9,
+                "children": [
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-9-detail-1",
+                    "title": "Edge computing",
+                    "type": "DETAIL",
+                    "order": 1,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-9-detail-2",
+                    "title": "Robotics",
+                    "type": "DETAIL",
+                    "order": 2,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-9-detail-3",
+                    "title": "5G/6G",
+                    "type": "DETAIL",
+                    "order": 3,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-9-detail-4",
+                    "title": "Digital identity",
+                    "type": "DETAIL",
+                    "order": 4,
+                    "children": []
+                  },
+                  {
+                    "id": "part-b-topic-12-emerging-technologies-subtopic-9-detail-5",
+                    "title": "Future technology trends",
+                    "type": "DETAIL",
+                    "order": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-10",
+                "title": "Federated learning",
+                "type": "SUBTOPIC",
+                "order": 10,
+                "children": []
+              },
+              {
+                "id": "part-b-topic-12-emerging-technologies-subtopic-11",
+                "title": "Privacy-enhancing technologies",
+                "type": "SUBTOPIC",
+                "order": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "part-b-topic-13-current-trends-and-recent-advancement-in-ict",
+            "title": "Current Trends and Recent Advancement in ICT",
+            "type": "TOPIC",
+            "order": 13,
+            "children": [
+              {
+                "id": "part-b-topic-13-current-trends-and-recent-advancement-in-ict-subtopic-1",
+                "title": "Current trends and recent advances in the field of Information and Communication Technology",
+                "type": "SUBTOPIC",
+                "order": 1,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "date": "2026-12-24",
+      "weekNumber": 1,
+      "title": "Week 1 · 24 Dec",
+      "objective": "Take a short baseline quiz; begin Coding-Decoding and Blood Relation.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-25",
+      "weekNumber": 1,
+      "title": "Week 1 · 25 Dec",
+      "objective": "Age and Height, Direction Knowledge, Clock and Calendar, Venn Diagram, Rank and Position.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-26",
+      "weekNumber": 1,
+      "title": "Week 1 · 26 Dec",
+      "objective": "Arithmetic Progression, word sequences, missing character, analogy and picture-based reasoning.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-27",
+      "weekNumber": 1,
+      "title": "Week 1 · 27 Dec",
+      "objective": "Probability, Data Interpretation and Data Sufficiency, Symmetry and Mathematical operations.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-28",
+      "weekNumber": 1,
+      "title": "Week 1 · 28 Dec",
+      "objective": "Mathematical modelling, proofs, analytical ability, statement and prediction; start Number system and LCM/HCF.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-29",
+      "weekNumber": 1,
+      "title": "Week 1 · 29 Dec",
+      "objective": "Percentage and partnership, Profit and loss, Simple and compound interest, Ratio and proportion.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2026-12-30",
+      "weekNumber": 1,
+      "title": "Week 1 · 30 Dec",
+      "objective": "Reasoning sectional test; review mistakes and rework weak question types.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2026-12-31",
+      "weekNumber": 2,
+      "title": "Week 2 · 31 Dec",
+      "objective": "Time and work, wages and chain rule; Time, speed and distance.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-01",
+      "weekNumber": 2,
+      "title": "Week 2 · 01 Jan",
+      "objective": "Average, mean, mode and median; Brackets and expansions; powers, roots and exponents.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-02",
+      "weekNumber": 2,
+      "title": "Week 2 · 02 Jan",
+      "objective": "Polynomials and factorisation; linear and quadratic equations; geometry, mensuration, coordinate geometry and trigonometry.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-03",
+      "weekNumber": 2,
+      "title": "Week 2 · 03 Jan",
+      "objective": "Constitution: political science concept, Preamble, democratic values, nationalism, secularism, rights and citizenship; framing and characteristics.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-04",
+      "weekNumber": 2,
+      "title": "Week 2 · 04 Jan",
+      "objective": "Fundamental rights, duties and Directive Principles; Union and State legislature, executive and judiciary; local self-government.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-05",
+      "weekNumber": 2,
+      "title": "Week 2 · 05 Jan",
+      "objective": "Party system, elections, challenges and responses in Indian democracy, development and democracy; practise Gujarati and English comprehension, inference and assertion-style questions.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-06",
+      "weekNumber": 2,
+      "title": "Week 2 · 06 Jan",
+      "objective": "Part A sectional test (90-question practice set); analyse errors across reasoning, quantitative aptitude, Constitution and comprehension.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-01-07",
+      "weekNumber": 3,
+      "title": "Week 3 · 07 Jan",
+      "objective": "Programming fundamentals and control structures; write small examples and explain their flow.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-08",
+      "weekNumber": 3,
+      "title": "Week 3 · 08 Jan",
+      "objective": "Functions and modular programming, arrays, strings and OOP concepts.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-09",
+      "weekNumber": 3,
+      "title": "Week 3 · 09 Jan",
+      "objective": "Exception handling and programming best practices; recursion, arrays, stacks and queues.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-10",
+      "weekNumber": 3,
+      "title": "Week 3 · 10 Jan",
+      "objective": "Linked lists, trees, binary search trees and binary heaps.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-11",
+      "weekNumber": 3,
+      "title": "Week 3 · 11 Jan",
+      "objective": "Graphs; searching, sorting and hashing algorithms.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-12",
+      "weekNumber": 3,
+      "title": "Week 3 · 12 Jan",
+      "objective": "Time and space complexity / Big-O, basic dynamic programming, Singleton and Factory patterns.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-13",
+      "weekNumber": 3,
+      "title": "Week 3 · 13 Jan",
+      "objective": "Part B sectional test; trace code and data structures by hand, then review errors.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-01-14",
+      "weekNumber": 4,
+      "title": "Week 4 · 14 Jan",
+      "objective": "Software engineering fundamentals, SDLC, process models, requirements techniques/types and SRS.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-15",
+      "weekNumber": 4,
+      "title": "Week 4 · 15 Jan",
+      "objective": "Architecture, project management, quality assurance, testing, configuration/version management, maintenance, DevOps/CI/CD and emerging practices.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-16",
+      "weekNumber": 4,
+      "title": "Week 4 · 16 Jan",
+      "objective": "Use-case, class and sequence UML diagrams; Agile Scrum, Git/GitHub workflow and Secure SDLC.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-17",
+      "weekNumber": 4,
+      "title": "Week 4 · 17 Jan",
+      "objective": "Web fundamentals, front-end, back-end, API development/integration and UI/UX design.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-18",
+      "weekNumber": 4,
+      "title": "Week 4 · 18 Jan",
+      "objective": "Cloud-based hosting, microservices, Docker/containerization and serverless computing.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-19",
+      "weekNumber": 4,
+      "title": "Week 4 · 19 Jan",
+      "objective": "Mobile platforms (Flutter and React Native), REST versus GraphQL, JWT/OAuth authentication and PWAs.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-20",
+      "weekNumber": 4,
+      "title": "Week 4 · 20 Jan",
+      "objective": "Software/application sectional test; draw UML and architecture diagrams from memory.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-01-21",
+      "weekNumber": 5,
+      "title": "Week 5 · 21 Jan",
+      "objective": "DBMS/RDBMS, relational and NoSQL databases, SQL versus NoSQL; schema design, data modelling, relationships and normalisation.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-22",
+      "weekNumber": 5,
+      "title": "Week 5 · 22 Jan",
+      "objective": "Tables, keys, constraints, indexes and integrity; SQL categories (DDL, DML, DCL, TCL).",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-23",
+      "weekNumber": 5,
+      "title": "Week 5 · 23 Jan",
+      "objective": "SQL queries, joins, views and functions; practise reading and writing representative queries.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-24",
+      "weekNumber": 5,
+      "title": "Week 5 · 24 Jan",
+      "objective": "Stored procedures, functions, triggers, cursors and transactions.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-25",
+      "weekNumber": 5,
+      "title": "Week 5 · 25 Jan",
+      "objective": "Database security, backup/recovery, performance and management; ACID and CAP.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-26",
+      "weekNumber": 5,
+      "title": "Week 5 · 26 Jan",
+      "objective": "Indexing strategies and query optimisation; software licence types, EULA, GPL/MIT/Apache, hardware warranty/AMC and BIOS/UEFI lifecycle.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-27",
+      "weekNumber": 5,
+      "title": "Week 5 · 27 Jan",
+      "objective": "Database/licensing sectional test; revisit SQL and database design errors.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-01-28",
+      "weekNumber": 6,
+      "title": "Week 6 · 28 Jan",
+      "objective": "Network fundamentals, types, topologies and components (NIC, switch, router, hub, modem, Wi-Fi, gateway, repeater, bridge and firewall).",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-29",
+      "weekNumber": 6,
+      "title": "Week 6 · 29 Jan",
+      "objective": "Wired/wireless transmission, twisted pair, coaxial cable, optical fibre, bandwidth and data transmission.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-30",
+      "weekNumber": 6,
+      "title": "Week 6 · 30 Jan",
+      "objective": "IP addressing and internet basics; OSI model, DNS, DHCP, NAT, VLAN, IPv6 and QoS.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-01-31",
+      "weekNumber": 6,
+      "title": "Week 6 · 31 Jan",
+      "objective": "Internet, intranet, extranet, browsers, web servers, email and VPN.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-01",
+      "weekNumber": 6,
+      "title": "Week 6 · 01 Feb",
+      "objective": "Emerging networking technologies: IoT, 5G, SDN and network virtualisation.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-02",
+      "weekNumber": 6,
+      "title": "Week 6 · 02 Feb",
+      "objective": "Cellular technologies (3G, 4G, GSM, CDMA and 5G); common network and wireless communication standards.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-03",
+      "weekNumber": 6,
+      "title": "Week 6 · 03 Feb",
+      "objective": "Networks sectional test; draw the OSI model and revise protocol/technology distinctions.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-02-04",
+      "weekNumber": 7,
+      "title": "Week 7 · 04 Feb",
+      "objective": "Structured, semi-structured and unstructured data; analytics lifecycle and e-Governance applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-05",
+      "weekNumber": 7,
+      "title": "Week 7 · 05 Feb",
+      "objective": "Descriptive, diagnostic, predictive and prescriptive analytics; basic statistical measures.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-06",
+      "weekNumber": 7,
+      "title": "Week 7 · 06 Feb",
+      "objective": "Data warehouses, OLTP versus OLAP, data cubes, star/snowflake/fact-constellation models.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-07",
+      "weekNumber": 7,
+      "title": "Week 7 · 07 Feb",
+      "objective": "Data mining basics and techniques; BI, Decision Support Systems and MIS.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-08",
+      "weekNumber": 7,
+      "title": "Week 7 · 08 Feb",
+      "objective": "Big Data 5Vs, data lakes/warehouses and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-09",
+      "weekNumber": 7,
+      "title": "Week 7 · 09 Feb",
+      "objective": "ETL versus ELT, visualisation and data governance; practise interpreting simple analytics scenarios.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-10",
+      "weekNumber": 7,
+      "title": "Week 7 · 10 Feb",
+      "objective": "Data analytics sectional test plus a short Part A mixed set.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-02-11",
+      "weekNumber": 8,
+      "title": "Week 8 · 11 Feb",
+      "objective": "Data/network storage and management; DAS, NAS and SAN.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-12",
+      "weekNumber": 8,
+      "title": "Week 8 · 12 Feb",
+      "objective": "Backup, recovery, data lifecycle; high availability, fault tolerance, BCP, DR, RPO and RTO.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-13",
+      "weekNumber": 8,
+      "title": "Week 8 · 13 Feb",
+      "objective": "Server/storage/network virtualisation, virtual machines and hypervisors; cloud service and deployment models.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-14",
+      "weekNumber": 8,
+      "title": "Week 8 · 14 Feb",
+      "objective": "Government community cloud, MeghRaj/GI Cloud, data sovereignty, AWS/Azure/GCP/OpenStack/VMware, data-centre trends, network storage types and GCC services.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-15",
+      "weekNumber": 8,
+      "title": "Week 8 · 15 Feb",
+      "objective": "Cybersecurity fundamentals: CIA, threats, vulnerabilities, risks and security concepts; malware, ransomware, phishing and social engineering.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-16",
+      "weekNumber": 8,
+      "title": "Week 8 · 16 Feb",
+      "objective": "Botnets, DDoS and password attacks; encryption, hashing, IAM/IDAM, authentication, authorisation, MFA/2FA and access control.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-17",
+      "weekNumber": 8,
+      "title": "Week 8 · 17 Feb",
+      "objective": "Data-centre/cybersecurity foundations test; review cloud and security terminology.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-02-18",
+      "weekNumber": 9,
+      "title": "Week 9 · 18 Feb",
+      "objective": "Firewalls, IDS/IPS, VPN, endpoint and Wi-Fi security, Zero Trust; SOC, SIEM, incident response, forensics, VAPT and ethical hacking.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-19",
+      "weekNumber": 9,
+      "title": "Week 9 · 19 Feb",
+      "objective": "CERT-In, NIC-CERT, NCCC, NCIIPC, Cyber Swachhta Kendra, I4C, Cyber Surakshit Bharat and national frameworks.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-20",
+      "weekNumber": 9,
+      "title": "Week 9 · 20 Feb",
+      "objective": "IT Act 2000, DPDP Act, National Cyber Security Policy and international frameworks; cybersecurity best practices and cyber hygiene.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-21",
+      "weekNumber": 9,
+      "title": "Week 9 · 21 Feb",
+      "objective": "Data-centre security: IAM, encryption, network security, Zero Trust, monitoring, logging and auditing; OWASP Top 10, secure coding, PKI and certificates.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-22",
+      "weekNumber": 9,
+      "title": "Week 9 · 22 Feb",
+      "objective": "e-Governance concepts, objectives, benefits, good-governance principles, digital transformation, Digital India and service-delivery framework.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-23",
+      "weekNumber": 9,
+      "title": "Week 9 · 23 Feb",
+      "objective": "G2G/G2C/G2B/G2E/B2C models; online service delivery and grievance redressal; IT governance, government IT/ITeS policies and COBIT 2019.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-24",
+      "weekNumber": 9,
+      "title": "Week 9 · 24 Feb",
+      "objective": "Cybersecurity/e-Governance sectional test; write a one-page incident-response and e-Governance concept recall sheet.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-02-25",
+      "weekNumber": 10,
+      "title": "Week 10 · 25 Feb",
+      "objective": "Digital government platforms, APIs/API gateways, EDI, interoperability, data exchange/integration and collaborative platforms.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-26",
+      "weekNumber": 10,
+      "title": "Week 10 · 26 Feb",
+      "objective": "Smart governance: cities, villages, digital public services, DPI, e-Health, e-Education, e-Employment, e-Agriculture, GIS and citizen-centric delivery.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-27",
+      "weekNumber": 10,
+      "title": "Week 10 · 27 Feb",
+      "objective": "UPI, AePS, NETC, Aadhaar, DigiLocker, Entity Locker, eSign, digital signatures, digital libraries and DPI.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-02-28",
+      "weekNumber": 10,
+      "title": "Week 10 · 28 Feb",
+      "objective": "Open Government Data, privacy/data protection basics, accessibility/inclusion, IndEA, MDDS, Open API policy and ServicePlus.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-01",
+      "weekNumber": 10,
+      "title": "Week 10 · 01 Mar",
+      "objective": "National e-Governance ecosystem: NeGP, NeGD and MeitY initiatives; MMPs, e-Kranti, UMANG, DigiLocker, Aadhaar, e-Sign, API Setu, BharatNet, ONDC and MeghRaj/GI Cloud.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-02",
+      "weekNumber": 10,
+      "title": "Week 10 · 02 Mar",
+      "objective": "Gujarat initiatives: Digital Gujarat, eGram Vishwagram, IFMS, SWAGAT, AnyROR, eOlakh, eSarkar, GSWAN, Gujarat State Data Centre, RoW Gujarat Portal, Jan Seva Kendra and iKhedut; policies and organisations.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-03",
+      "weekNumber": 10,
+      "title": "Week 10 · 03 Mar",
+      "objective": "e-Governance / initiatives sectional test; practise matching each scheme, platform and organisation to its role.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-03-04",
+      "weekNumber": 11,
+      "title": "Week 11 · 04 Mar",
+      "objective": "Artificial Intelligence: fundamentals, types, applications, governance, responsible AI, AI agents, agentic AI and explainable AI.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-05",
+      "weekNumber": 11,
+      "title": "Week 11 · 05 Mar",
+      "objective": "Generative AI: LLMs, prompt engineering, applications, limitations and responsible use.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-06",
+      "weekNumber": 11,
+      "title": "Week 11 · 06 Mar",
+      "objective": "Machine learning fundamentals, learning techniques, algorithms and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-07",
+      "weekNumber": 11,
+      "title": "Week 11 · 07 Mar",
+      "objective": "Blockchain: distributed ledger, smart contracts, consensus, cryptography and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-08",
+      "weekNumber": 11,
+      "title": "Week 11 · 08 Mar",
+      "objective": "IoT architecture, sensors, communication protocols, edge computing and smart applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-09",
+      "weekNumber": 11,
+      "title": "Week 11 · 09 Mar",
+      "objective": "Compare AI/GenAI/ML, blockchain and IoT; make short recall diagrams and solve mixed questions.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-10",
+      "weekNumber": 11,
+      "title": "Week 11 · 10 Mar",
+      "objective": "Emerging-technology sectional test; log weak concepts for Week 12 review.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-03-11",
+      "weekNumber": 12,
+      "title": "Week 12 · 11 Mar",
+      "objective": "HPC/supercomputing, concepts, National Supercomputing Mission and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-12",
+      "weekNumber": 12,
+      "title": "Week 12 · 12 Mar",
+      "objective": "Quantum computing, fundamentals, qubits, quantum communication/cryptography, National Quantum Mission and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-13",
+      "weekNumber": 12,
+      "title": "Week 12 · 13 Mar",
+      "objective": "Spatial computing: GIS, digital twins, AR, VR, MR and applications.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-14",
+      "weekNumber": 12,
+      "title": "Week 12 · 14 Mar",
+      "objective": "Edge computing, robotics, 5G/6G, digital identity and future technology trends.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-15",
+      "weekNumber": 12,
+      "title": "Week 12 · 15 Mar",
+      "objective": "Federated learning and privacy-enhancing technologies; review all 11 Emerging Technologies subtopics.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-16",
+      "weekNumber": 12,
+      "title": "Week 12 · 16 Mar",
+      "objective": "Current trends and recent ICT advances; update the current-affairs/ICT examples and revisit any unfinished syllabus details.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-17",
+      "weekNumber": 12,
+      "title": "Week 12 · 17 Mar",
+      "objective": "First full-syllabus mock (210 questions, using the official duration if available); analyse errors and rank weak areas.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-03-18",
+      "weekNumber": 13,
+      "title": "Week 13 · 18 Mar",
+      "objective": "Part A reasoning: all 20 listed subtopics; practise mixed timed questions.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-19",
+      "weekNumber": 13,
+      "title": "Week 13 · 19 Mar",
+      "objective": "Quantitative aptitude: all 15 numbered subtopics, including geometry/mensuration details.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-20",
+      "weekNumber": 13,
+      "title": "Week 13 · 20 Mar",
+      "objective": "Constitution and comprehension; practise both Gujarati and English passages.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-21",
+      "weekNumber": 13,
+      "title": "Week 13 · 21 Mar",
+      "objective": "Programming, data structures and software engineering; trace algorithms and redraw UML/SDLC concepts.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-22",
+      "weekNumber": 13,
+      "title": "Week 13 · 22 Mar",
+      "objective": "Application development, databases and licences; practise SQL, APIs and architecture comparisons.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-23",
+      "weekNumber": 13,
+      "title": "Week 13 · 23 Mar",
+      "objective": "Networks and data analytics; redraw OSI/network diagrams and revise analytics workflows.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-24",
+      "weekNumber": 13,
+      "title": "Week 13 · 24 Mar",
+      "objective": "Second full-syllabus mock; compare score and error categories with 17 March.",
+      "plannedMinutes": 180
+    },
+    {
+      "date": "2027-03-25",
+      "weekNumber": 14,
+      "title": "Week 14 · 25 Mar",
+      "objective": "Data centre and cybersecurity: revise every nested detail, security framework, control and acronym.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-26",
+      "weekNumber": 14,
+      "title": "Week 14 · 26 Mar",
+      "objective": "e-Governance and central/Gujarat initiatives: recall platforms, policies, organisations and use cases.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-27",
+      "weekNumber": 14,
+      "title": "Week 14 · 27 Mar",
+      "objective": "Emerging technologies and current ICT trends; consolidate comparison tables and current examples.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-28",
+      "weekNumber": 14,
+      "title": "Week 14 · 28 Mar",
+      "objective": "Part A mixed sectional test; repair the three weakest Part A areas.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-29",
+      "weekNumber": 14,
+      "title": "Week 14 · 29 Mar",
+      "objective": "Part B mixed sectional test; repair the three weakest Part B areas.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-30",
+      "weekNumber": 14,
+      "title": "Week 14 · 30 Mar",
+      "objective": "Third full-syllabus mock; use official timing/marking if available, then review only high-value errors.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-03-31",
+      "weekNumber": 14,
+      "title": "Week 14 · 31 Mar",
+      "objective": "Light final review: error log, formulas, definitions, diagrams, current-affairs notes and sleep/rest. Do not start a large new topic.",
+      "plannedMinutes": 120
+    }
+  ]
+}

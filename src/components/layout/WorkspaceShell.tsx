@@ -89,7 +89,7 @@ export function WorkspaceShell({
   };
 
   return (
-    <div className="min-h-screen bg-[#f6f7fb]">
+    <div className="workspace-page min-h-screen">
       {sidebarOpen && (
         <button
           aria-label="Close navigation"
@@ -147,7 +147,7 @@ export function WorkspaceShell({
       </aside>
 
       <div className="min-h-screen md:pl-[248px]">
-        <header className="sticky top-0 z-20 flex h-[68px] items-center justify-between border-b border-slate-200/80 bg-white/90 px-4 backdrop-blur-md sm:px-7">
+        <header className="workspace-header sticky top-0 z-20 flex h-[68px] items-center justify-between border-b border-slate-200/80 px-4 backdrop-blur-md sm:px-7">
           <div className="flex items-center gap-3">
             <button className="rounded-lg border border-slate-200 p-2 text-slate-600 md:hidden" onClick={() => setSidebarOpen(true)} aria-label="Open menu">
               <Menu size={18} />

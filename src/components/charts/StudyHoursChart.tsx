@@ -24,11 +24,11 @@ export function StudyHoursChart({ data }: { data: Point[] }) {
                 <stop offset="95%" stopColor="#6366f1" stopOpacity={0.01} />
               </linearGradient>
             </defs>
-            <CartesianGrid stroke="#eef0f5" strokeDasharray="4 5" vertical={false} />
+            <CartesianGrid stroke="var(--line)" strokeDasharray="4 5" vertical={false} />
             <XAxis dataKey="label" axisLine={false} tickLine={false} tick={{ fill: "#94a3b8", fontSize: 11 }} />
             <YAxis axisLine={false} tickLine={false} tick={{ fill: "#94a3b8", fontSize: 10 }} />
             <Tooltip
-              contentStyle={{ border: "1px solid #e8eaf0", borderRadius: 12, fontSize: 12 }}
+              contentStyle={{ border: "1px solid var(--line)", borderRadius: 12, fontSize: 12, backgroundColor: "var(--surface)", color: "var(--foreground)" }}
               formatter={(value) => [`${value ?? 0} hours`, "Study time"]}
             />
             <Area type="monotone" dataKey="hours" stroke="#5b55e7" strokeWidth={2.5} fill="url(#studyHoursFill)" />

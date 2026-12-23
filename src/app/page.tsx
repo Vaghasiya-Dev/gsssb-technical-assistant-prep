@@ -11,6 +11,7 @@ import {
   UsersRound,
 } from "lucide-react";
 import { getCurrentUser } from "@/lib/auth";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 
 const highlights = [
   {
@@ -39,7 +40,7 @@ export default async function HomePage() {
   if (await getCurrentUser()) redirect("/dashboard");
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#f7f8fc]">
+    <main className="landing-page min-h-screen overflow-hidden">
       <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
         <Link href="/" className="inline-flex items-center gap-3">
           <span className="brand-mark">G</span>
@@ -48,6 +49,7 @@ export default async function HomePage() {
           </span>
         </Link>
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <Link href="/login" className="button-secondary border-transparent bg-transparent">
             Sign in
           </Link>

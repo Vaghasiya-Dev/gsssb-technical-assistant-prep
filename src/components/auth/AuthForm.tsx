@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 
 type AuthMode = "login" | "register" | "forgot" | "reset";
 
@@ -96,12 +97,15 @@ export function AuthForm({ mode, token }: { mode: AuthMode; token?: string }) {
 
   return (
     <div className="w-full max-w-md">
-      <Link href="/" className="mb-9 inline-flex items-center gap-3">
-        <span className="brand-mark">G</span>
-        <span className="text-sm font-bold tracking-tight text-slate-900">
-          GSSSB <span className="text-indigo-600">Study Tracker</span>
-        </span>
-      </Link>
+      <div className="mb-9 flex items-center justify-between gap-3">
+        <Link href="/" className="inline-flex items-center gap-3">
+          <span className="brand-mark">G</span>
+          <span className="text-sm font-bold tracking-tight text-slate-900">
+            GSSSB <span className="text-indigo-600">Study Tracker</span>
+          </span>
+        </Link>
+        <ThemeToggle />
+      </div>
       <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-xl shadow-slate-200/50 sm:p-9">
         <p className="eyebrow">YOUR PREPARATION, ORGANIZED</p>
         <h1 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">

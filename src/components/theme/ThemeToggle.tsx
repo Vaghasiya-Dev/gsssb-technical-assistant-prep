@@ -10,19 +10,24 @@ export function ThemeToggle() {
   const { theme, setTheme } = useTheme();
   const mounted = useSyncExternalStore(subscribe, () => true, () => false);
   const current = mounted ? theme ?? "system" : "system";
-  const Icon = current === "light" ? Sun : current === "dark" ? Moon : Monitor;
+  const options = {
+    light: { label: "light", Icon: Sun },
+    dark: { label: "dark", Icon: Moon },
+    system: { label: "system", Icon: Monitor },
+  } as const;
+  const order = ["system", "light", "dark"] as const;
+  const currentTheme = order.find((value) => value === current) ?? "system";
+  const next = order[(order.indexOf(currentTheme) + 1) % order.length];
+  const Icon = options[currentTheme].Icon;
   return (
-    <label className="theme-picker" title="Choose light, dark, or system theme">
-      <Icon size={16} aria-hidden="true" />
-      <select
-        aria-label="Color theme"
-        value={current}
-        onChange={(event) => setTheme(event.target.value)}
-      >
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-        <option value="system">System</option>
-      </select>
-    </label>
+    <button
+      type="button"
+      className="theme-toggle"
+      aria-label={`Theme is ${options[currentTheme].label}. Switch to ${next} theme.`}
+      title={`Theme: ${options[currentTheme].label}. Click for ${next}.`}
+      onClick={() => setTheme(next)}
+    >
+      <Icon size={17} aria-hidden="true" />
+    </button>
   );
 }

@@ -126,38 +126,28 @@ button:disabled {
   box-shadow: 0 0 0 3px #6366f11a;
 }
 
-.theme-picker {
+.theme-toggle {
   display: inline-flex;
-  min-height: 38px;
+  width: 38px;
+  height: 38px;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
   border: 1px solid var(--line);
   border-radius: 11px;
   background: var(--surface);
-  padding: 0 9px;
   color: var(--muted);
-  transition: border-color 150ms ease, background 150ms ease, color 150ms ease;
-}
-
-.theme-picker:focus-within {
-  border-color: #818cf8;
-  color: var(--indigo);
-}
-
-.theme-picker select {
-  max-width: 76px;
-  border: 0;
-  outline: 0;
-  background: transparent;
-  color: var(--foreground);
-  font-size: 12px;
-  font-weight: 600;
   cursor: pointer;
+  transition: background 150ms ease, color 150ms ease;
 }
 
-.theme-picker option {
-  background: var(--surface);
+.theme-toggle:hover {
+  background: var(--surface-subtle);
   color: var(--foreground);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 1px;
 }
 
 .auth-page {
@@ -339,8 +329,7 @@ html.dark body {
 }
 
 .dark .button-secondary,
-.dark .form-input,
-.dark .theme-picker {
+.dark .form-input {
   border-color: var(--line);
   background-color: var(--surface-muted);
   color: var(--foreground);

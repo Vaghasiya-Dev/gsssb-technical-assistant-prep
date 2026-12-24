@@ -105,7 +105,7 @@ export default async function DashboardPage() {
             <div className="mt-4 rounded-xl border border-indigo-100 bg-indigo-50/60 p-3.5">
               <p className="text-xs font-semibold text-indigo-900">Preparation deadline</p>
               <p className="mt-1 text-[11px] text-indigo-700">
-                {metrics.daysRemaining} days remaining through 31 March 2027
+                {metrics.daysRemaining} days remaining through 4 April 2027
               </p>
             </div>
           </section>

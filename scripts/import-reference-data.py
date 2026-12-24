@@ -125,8 +125,8 @@ def parse_roadmap() -> list:
             year += 1
         previous_month = month
         scheduled_date = date(year, month, day_number)
-        study_day = (scheduled_date - date(2026, 12, 24)).days + 1
-        is_final_light_day = scheduled_date == date(2027, 3, 31)
+        study_day = (scheduled_date - date(2026, 12, 28)).days + 1
+        is_final_light_day = scheduled_date == date(2027, 4, 4)
         is_weekly_light_day = study_day % 7 == 0
         planned_minutes = (
             120 if is_final_light_day else (180 if is_weekly_light_day else 240)
@@ -142,13 +142,13 @@ def parse_roadmap() -> list:
         )
 
     expected_dates = {
-        date.fromordinal(date(2026, 12, 24).toordinal() + index).isoformat()
+        date.fromordinal(date(2026, 12, 28).toordinal() + index).isoformat()
         for index in range(98)
     }
     actual_dates = [day["date"] for day in days]
     if len(days) != 98 or len(set(actual_dates)) != 98 or set(actual_dates) != expected_dates:
         raise ValueError(
-            f"Expected 98 unique roadmap dates from 2026-12-24 to 2027-03-31; found {len(days)}."
+            f"Expected 98 unique roadmap dates from 2026-12-28 to 2027-04-04; found {len(days)}."
         )
 
     return days
@@ -178,8 +178,8 @@ def main() -> None:
             "advertisement": "456/2026-27",
             "examQuestions": 210,
             "examMarks": 210,
-            "studyStartDate": "2026-12-24",
-            "studyEndDate": "2027-03-31",
+            "studyStartDate": "2026-12-28",
+            "studyEndDate": "2027-04-04",
             "expectedDays": 98,
             "counts": topic_counts,
         },

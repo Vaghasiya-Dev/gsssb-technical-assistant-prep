@@ -84,7 +84,7 @@ export function TodayPlanCard({ plan }: { plan: Plan }) {
         <div className="p-5">
           <p className="text-sm font-medium text-slate-700">No roadmap target is scheduled for today.</p>
           <p className="mt-1 text-xs leading-5 text-slate-400">
-            The imported study calendar runs from 24 December 2026 through 31 March 2027. You can still add a personal target in the planner.
+            The imported study calendar runs from 28 December 2026 through 4 April 2027. You can still add a personal target in the planner.
           </p>
         </div>
       )}

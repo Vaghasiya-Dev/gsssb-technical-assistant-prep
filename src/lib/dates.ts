@@ -1,4 +1,4 @@
-const EXAM_DEADLINE = new Date("2027-03-31T00:00:00.000Z");
+const EXAM_DEADLINE = new Date("2027-04-04T00:00:00.000Z");
 const APP_TIME_ZONE = "Asia/Kolkata";
 
 export function appDateKey(value = new Date()): string {

@@ -37,7 +37,7 @@ export function Planner() {
   const [rescheduleDate, setRescheduleDate] = useState("");
 
   const refresh = async () => {
-    const response = await fetch("/api/planner?from=2026-12-24&to=2027-03-31", { cache: "no-store" });
+    const response = await fetch("/api/planner?from=2026-12-28&to=2027-04-04", { cache: "no-store" });
     const data = (await response.json()) as { roadmapDays?: RoadmapDay[]; customTargets?: CustomTarget[]; error?: string };
     if (!response.ok) throw new Error(data.error ?? "Could not load planner.");
     setDays(data.roadmapDays ?? []);
@@ -191,7 +191,7 @@ export function Planner() {
           ) : (
             <div className="mt-5 rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 px-5 py-10 text-center">
               <p className="text-sm font-semibold text-slate-700">No supplied roadmap item on this date.</p>
-              <p className="mx-auto mt-1 max-w-md text-xs leading-5 text-slate-400">The official study plan covers 24 December 2026 through 31 March 2027. Add personal targets for any other date.</p>
+              <p className="mx-auto mt-1 max-w-md text-xs leading-5 text-slate-400">The official study plan covers 28 December 2026 through 4 April 2027. Add personal targets for any other date.</p>
             </div>
           )}
 

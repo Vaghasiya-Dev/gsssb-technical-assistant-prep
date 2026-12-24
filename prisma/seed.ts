@@ -77,15 +77,26 @@ async function seedSyllabus() {
         ),
       );
     },
-    { timeout: 120_000 },
+    { timeout: 300_000 },
   );
 }
 
 async function seedRoadmap() {
   const days = referenceData.roadmap as ReferenceDay[];
+  const startDate = new Date("2026-12-28T00:00:00.000Z");
+  const endDate = new Date("2027-04-05T00:00:00.000Z");
   const syllabusNodes = await prisma.syllabusNode.findMany({
     where: { type: { in: ["TOPIC", "SUBTOPIC"] } },
     select: { id: true, title: true },
+  });
+
+  await prisma.roadmapDay.deleteMany({
+    where: {
+      OR: [
+        { date: { lt: startDate } },
+        { date: { gte: endDate } },
+      ],
+    },
   });
 
   const links: Array<{ dayDate: Date; nodeId: string }> = [];

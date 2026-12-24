@@ -3,8 +3,8 @@
     "advertisement": "456/2026-27",
     "examQuestions": 210,
     "examMarks": 210,
-    "studyStartDate": "2026-12-24",
-    "studyEndDate": "2027-03-31",
+    "studyStartDate": "2026-12-28",
+    "studyEndDate": "2027-04-04",
     "expectedDays": 98,
     "counts": {
       "topics": 18,
@@ -3878,688 +3878,688 @@
   },
   "roadmap": [
     {
-      "date": "2026-12-24",
-      "weekNumber": 1,
-      "title": "Week 1 · 24 Dec",
-      "objective": "Take a short baseline quiz; begin Coding-Decoding and Blood Relation.",
-      "plannedMinutes": 240
-    },
-    {
-      "date": "2026-12-25",
-      "weekNumber": 1,
-      "title": "Week 1 · 25 Dec",
-      "objective": "Age and Height, Direction Knowledge, Clock and Calendar, Venn Diagram, Rank and Position.",
-      "plannedMinutes": 240
-    },
-    {
-      "date": "2026-12-26",
-      "weekNumber": 1,
-      "title": "Week 1 · 26 Dec",
-      "objective": "Arithmetic Progression, word sequences, missing character, analogy and picture-based reasoning.",
-      "plannedMinutes": 240
-    },
-    {
-      "date": "2026-12-27",
-      "weekNumber": 1,
-      "title": "Week 1 · 27 Dec",
-      "objective": "Probability, Data Interpretation and Data Sufficiency, Symmetry and Mathematical operations.",
-      "plannedMinutes": 240
-    },
-    {
       "date": "2026-12-28",
       "weekNumber": 1,
       "title": "Week 1 · 28 Dec",
-      "objective": "Mathematical modelling, proofs, analytical ability, statement and prediction; start Number system and LCM/HCF.",
+      "objective": "Take a short baseline quiz; begin Coding-Decoding and Blood Relation.",
       "plannedMinutes": 240
     },
     {
       "date": "2026-12-29",
       "weekNumber": 1,
       "title": "Week 1 · 29 Dec",
-      "objective": "Percentage and partnership, Profit and loss, Simple and compound interest, Ratio and proportion.",
+      "objective": "Age and Height, Direction Knowledge, Clock and Calendar, Venn Diagram, Rank and Position.",
       "plannedMinutes": 240
     },
     {
       "date": "2026-12-30",
       "weekNumber": 1,
       "title": "Week 1 · 30 Dec",
-      "objective": "Reasoning sectional test; review mistakes and rework weak question types.",
-      "plannedMinutes": 180
+      "objective": "Arithmetic Progression, word sequences, missing character, analogy and picture-based reasoning.",
+      "plannedMinutes": 240
     },
     {
       "date": "2026-12-31",
-      "weekNumber": 2,
-      "title": "Week 2 · 31 Dec",
-      "objective": "Time and work, wages and chain rule; Time, speed and distance.",
+      "weekNumber": 1,
+      "title": "Week 1 · 31 Dec",
+      "objective": "Probability, Data Interpretation and Data Sufficiency, Symmetry and Mathematical operations.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-01",
-      "weekNumber": 2,
-      "title": "Week 2 · 01 Jan",
-      "objective": "Average, mean, mode and median; Brackets and expansions; powers, roots and exponents.",
+      "weekNumber": 1,
+      "title": "Week 1 · 01 Jan",
+      "objective": "Mathematical modelling, proofs, analytical ability, statement and prediction; start Number system and LCM/HCF.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-02",
-      "weekNumber": 2,
-      "title": "Week 2 · 02 Jan",
-      "objective": "Polynomials and factorisation; linear and quadratic equations; geometry, mensuration, coordinate geometry and trigonometry.",
+      "weekNumber": 1,
+      "title": "Week 1 · 02 Jan",
+      "objective": "Percentage and partnership, Profit and loss, Simple and compound interest, Ratio and proportion.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-03",
-      "weekNumber": 2,
-      "title": "Week 2 · 03 Jan",
-      "objective": "Constitution: political science concept, Preamble, democratic values, nationalism, secularism, rights and citizenship; framing and characteristics.",
-      "plannedMinutes": 240
+      "weekNumber": 1,
+      "title": "Week 1 · 03 Jan",
+      "objective": "Reasoning sectional test; review mistakes and rework weak question types.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-01-04",
       "weekNumber": 2,
       "title": "Week 2 · 04 Jan",
-      "objective": "Fundamental rights, duties and Directive Principles; Union and State legislature, executive and judiciary; local self-government.",
+      "objective": "Time and work, wages and chain rule; Time, speed and distance.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-05",
       "weekNumber": 2,
       "title": "Week 2 · 05 Jan",
-      "objective": "Party system, elections, challenges and responses in Indian democracy, development and democracy; practise Gujarati and English comprehension, inference and assertion-style questions.",
+      "objective": "Average, mean, mode and median; Brackets and expansions; powers, roots and exponents.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-06",
       "weekNumber": 2,
       "title": "Week 2 · 06 Jan",
-      "objective": "Part A sectional test (90-question practice set); analyse errors across reasoning, quantitative aptitude, Constitution and comprehension.",
-      "plannedMinutes": 180
+      "objective": "Polynomials and factorisation; pair of linear and quadratic equations; geometry and mensuration: square, rectangle, triangle, circle, cube, cuboid, cylinder, cone, hemisphere and sphere; coordinate geometry and trigonometry.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-01-07",
-      "weekNumber": 3,
-      "title": "Week 3 · 07 Jan",
-      "objective": "Programming fundamentals and control structures; write small examples and explain their flow.",
+      "weekNumber": 2,
+      "title": "Week 2 · 07 Jan",
+      "objective": "Constitution: political science concept, Preamble, democratic values, nationalism, secularism, rights and citizenship; framing and characteristics.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-08",
-      "weekNumber": 3,
-      "title": "Week 3 · 08 Jan",
-      "objective": "Functions and modular programming, arrays, strings and OOP concepts.",
+      "weekNumber": 2,
+      "title": "Week 2 · 08 Jan",
+      "objective": "Fundamental rights, duties and Directive Principles; Union and State legislature, executive and judiciary; local self-government.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-09",
-      "weekNumber": 3,
-      "title": "Week 3 · 09 Jan",
-      "objective": "Exception handling and programming best practices; recursion, arrays, stacks and queues.",
+      "weekNumber": 2,
+      "title": "Week 2 · 09 Jan",
+      "objective": "Party system, elections, challenges and responses in Indian democracy, development and democracy; practise Gujarati and English comprehension, interpretation and inference, plus paragraph and statement-and-assertion questions.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-10",
-      "weekNumber": 3,
-      "title": "Week 3 · 10 Jan",
-      "objective": "Linked lists, trees, binary search trees and binary heaps.",
-      "plannedMinutes": 240
+      "weekNumber": 2,
+      "title": "Week 2 · 10 Jan",
+      "objective": "Part A sectional test (90-question practice set); analyse errors across reasoning, quantitative aptitude, Constitution and comprehension.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-01-11",
       "weekNumber": 3,
       "title": "Week 3 · 11 Jan",
-      "objective": "Graphs; searching, sorting and hashing algorithms.",
+      "objective": "Programming fundamentals and control structures; write small examples and explain their flow.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-12",
       "weekNumber": 3,
       "title": "Week 3 · 12 Jan",
-      "objective": "Time and space complexity / Big-O, basic dynamic programming, Singleton and Factory patterns.",
+      "objective": "Functions and modular programming, arrays and strings, plus Object-Oriented Programming concepts and practical examples.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-13",
       "weekNumber": 3,
       "title": "Week 3 · 13 Jan",
-      "objective": "Part B sectional test; trace code and data structures by hand, then review errors.",
-      "plannedMinutes": 180
+      "objective": "Exception handling and programming best practices; recursion, arrays, stacks and queues.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-01-14",
-      "weekNumber": 4,
-      "title": "Week 4 · 14 Jan",
-      "objective": "Software engineering fundamentals, SDLC, process models, requirements techniques/types and SRS.",
+      "weekNumber": 3,
+      "title": "Week 3 · 14 Jan",
+      "objective": "Linked lists, trees, binary search trees and binary heaps.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-15",
-      "weekNumber": 4,
-      "title": "Week 4 · 15 Jan",
-      "objective": "Architecture, project management, quality assurance, testing, configuration/version management, maintenance, DevOps/CI/CD and emerging practices.",
+      "weekNumber": 3,
+      "title": "Week 3 · 15 Jan",
+      "objective": "Graphs; searching, sorting and hashing algorithms.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-16",
-      "weekNumber": 4,
-      "title": "Week 4 · 16 Jan",
-      "objective": "Use-case, class and sequence UML diagrams; Agile Scrum, Git/GitHub workflow and Secure SDLC.",
+      "weekNumber": 3,
+      "title": "Week 3 · 16 Jan",
+      "objective": "Time and space complexity; Big-O notation, basic dynamic programming, and Singleton and Factory patterns.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-17",
-      "weekNumber": 4,
-      "title": "Week 4 · 17 Jan",
-      "objective": "Web fundamentals, front-end, back-end, API development/integration and UI/UX design.",
-      "plannedMinutes": 240
+      "weekNumber": 3,
+      "title": "Week 3 · 17 Jan",
+      "objective": "Part B sectional test; trace code and data structures by hand, then review errors.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-01-18",
       "weekNumber": 4,
       "title": "Week 4 · 18 Jan",
-      "objective": "Cloud-based hosting, microservices, Docker/containerization and serverless computing.",
+      "objective": "Software engineering fundamentals, SDLC and process models; software requirements techniques and types, requirements elicitation and SRS.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-19",
       "weekNumber": 4,
       "title": "Week 4 · 19 Jan",
-      "objective": "Mobile platforms (Flutter and React Native), REST versus GraphQL, JWT/OAuth authentication and PWAs.",
+      "objective": "Software architecture design, project management, software quality assurance and testing, configuration and version management, maintenance, DevOps and CI/CD, and emerging practices.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-20",
       "weekNumber": 4,
       "title": "Week 4 · 20 Jan",
-      "objective": "Software/application sectional test; draw UML and architecture diagrams from memory.",
-      "plannedMinutes": 180
+      "objective": "UML use-case, class and sequence diagrams; Agile Scrum basics, Git and GitHub workflow, and Secure SDLC.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-01-21",
-      "weekNumber": 5,
-      "title": "Week 5 · 21 Jan",
-      "objective": "DBMS/RDBMS, relational and NoSQL databases, SQL versus NoSQL; schema design, data modelling, relationships and normalisation.",
+      "weekNumber": 4,
+      "title": "Week 4 · 21 Jan",
+      "objective": "Web fundamentals, front-end development, back-end development, API development and integration, and UI/UX design.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-22",
-      "weekNumber": 5,
-      "title": "Week 5 · 22 Jan",
-      "objective": "Tables, keys, constraints, indexes and integrity; SQL categories (DDL, DML, DCL, TCL).",
+      "weekNumber": 4,
+      "title": "Week 4 · 22 Jan",
+      "objective": "Cloud-based application hosting, IaaS/PaaS/SaaS concepts, public/private/hybrid/multi-cloud, microservices, Docker and containerization, serverless computing and cloud benefits/challenges.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-23",
-      "weekNumber": 5,
-      "title": "Week 5 · 23 Jan",
-      "objective": "SQL queries, joins, views and functions; practise reading and writing representative queries.",
+      "weekNumber": 4,
+      "title": "Week 4 · 23 Jan",
+      "objective": "Mobile platforms (Flutter and React Native), REST versus GraphQL, JWT/OAuth authentication and PWAs.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-24",
-      "weekNumber": 5,
-      "title": "Week 5 · 24 Jan",
-      "objective": "Stored procedures, functions, triggers, cursors and transactions.",
-      "plannedMinutes": 240
+      "weekNumber": 4,
+      "title": "Week 4 · 24 Jan",
+      "objective": "Software/application sectional test; draw UML and architecture diagrams from memory.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-01-25",
       "weekNumber": 5,
       "title": "Week 5 · 25 Jan",
-      "objective": "Database security, backup/recovery, performance and management; ACID and CAP.",
+      "objective": "DBMS, RDBMS, relational and NoSQL databases, SQL and SQL versus NoSQL; schema design, data modelling, relationships and normalisation.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-26",
       "weekNumber": 5,
       "title": "Week 5 · 26 Jan",
-      "objective": "Indexing strategies and query optimisation; software licence types, EULA, GPL/MIT/Apache, hardware warranty/AMC and BIOS/UEFI lifecycle.",
+      "objective": "Tables, keys, constraints, indexes and integrity; SQL categories (DDL, DML, DCL, TCL).",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-27",
       "weekNumber": 5,
       "title": "Week 5 · 27 Jan",
-      "objective": "Database/licensing sectional test; revisit SQL and database design errors.",
-      "plannedMinutes": 180
+      "objective": "SQL DDL/DML/DCL/TCL, queries, joins, views and SQL functions; practise reading and writing representative queries.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-01-28",
-      "weekNumber": 6,
-      "title": "Week 6 · 28 Jan",
-      "objective": "Network fundamentals, types, topologies and components (NIC, switch, router, hub, modem, Wi-Fi, gateway, repeater, bridge and firewall).",
+      "weekNumber": 5,
+      "title": "Week 5 · 28 Jan",
+      "objective": "Database programming with stored procedures, functions, triggers, cursors and transactions.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-29",
-      "weekNumber": 6,
-      "title": "Week 6 · 29 Jan",
-      "objective": "Wired/wireless transmission, twisted pair, coaxial cable, optical fibre, bandwidth and data transmission.",
+      "weekNumber": 5,
+      "title": "Week 5 · 29 Jan",
+      "objective": "Database security, backup and recovery, performance optimisation and database management; ACID properties and CAP theorem.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-30",
-      "weekNumber": 6,
-      "title": "Week 6 · 30 Jan",
-      "objective": "IP addressing and internet basics; OSI model, DNS, DHCP, NAT, VLAN, IPv6 and QoS.",
+      "weekNumber": 5,
+      "title": "Week 5 · 30 Jan",
+      "objective": "Database indexing strategies and query optimisation basics; software licensing types, EULA, GNU GPL, MIT and Apache licenses, hardware warranty/AMC and BIOS/UEFI lifecycle.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-01-31",
-      "weekNumber": 6,
-      "title": "Week 6 · 31 Jan",
-      "objective": "Internet, intranet, extranet, browsers, web servers, email and VPN.",
-      "plannedMinutes": 240
+      "weekNumber": 5,
+      "title": "Week 5 · 31 Jan",
+      "objective": "Database/licensing sectional test; revisit SQL and database design errors.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-02-01",
       "weekNumber": 6,
       "title": "Week 6 · 01 Feb",
-      "objective": "Emerging networking technologies: IoT, 5G, SDN and network virtualisation.",
+      "objective": "Network fundamentals, network types, topologies and network components: NIC, switch, router, hub, modem, Wi-Fi, gateway, repeater, bridge and firewall.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-02",
       "weekNumber": 6,
       "title": "Week 6 · 02 Feb",
-      "objective": "Cellular technologies (3G, 4G, GSM, CDMA and 5G); common network and wireless communication standards.",
+      "objective": "Wired and wireless communication, twisted pair, coaxial cable and optical fiber; bandwidth and data transmission.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-03",
       "weekNumber": 6,
       "title": "Week 6 · 03 Feb",
-      "objective": "Networks sectional test; draw the OSI model and revise protocol/technology distinctions.",
-      "plannedMinutes": 180
+      "objective": "IP addressing and internet basics; OSI model, DNS, DHCP, NAT, VLAN, IPv6 and QoS.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-02-04",
-      "weekNumber": 7,
-      "title": "Week 7 · 04 Feb",
-      "objective": "Structured, semi-structured and unstructured data; analytics lifecycle and e-Governance applications.",
+      "weekNumber": 6,
+      "title": "Week 6 · 04 Feb",
+      "objective": "Internet, intranet, extranet, web browsers, web servers, email services and VPN.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-05",
-      "weekNumber": 7,
-      "title": "Week 7 · 05 Feb",
-      "objective": "Descriptive, diagnostic, predictive and prescriptive analytics; basic statistical measures.",
+      "weekNumber": 6,
+      "title": "Week 6 · 05 Feb",
+      "objective": "Emerging networking technologies: Internet of Things, 5G, Software-Defined Networking and network virtualization.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-06",
-      "weekNumber": 7,
-      "title": "Week 7 · 06 Feb",
-      "objective": "Data warehouses, OLTP versus OLAP, data cubes, star/snowflake/fact-constellation models.",
+      "weekNumber": 6,
+      "title": "Week 6 · 06 Feb",
+      "objective": "Cellular technologies (3G, 4G, GSM, CDMA and 5G); common network and wireless communication standards.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-07",
-      "weekNumber": 7,
-      "title": "Week 7 · 07 Feb",
-      "objective": "Data mining basics and techniques; BI, Decision Support Systems and MIS.",
-      "plannedMinutes": 240
+      "weekNumber": 6,
+      "title": "Week 6 · 07 Feb",
+      "objective": "Networks sectional test; draw the OSI model and revise protocol/technology distinctions.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-02-08",
       "weekNumber": 7,
       "title": "Week 7 · 08 Feb",
-      "objective": "Big Data 5Vs, data lakes/warehouses and applications.",
+      "objective": "Structured, semi-structured and unstructured data; data analytics lifecycle and applications in e-Governance.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-09",
       "weekNumber": 7,
       "title": "Week 7 · 09 Feb",
-      "objective": "ETL versus ELT, visualisation and data governance; practise interpreting simple analytics scenarios.",
+      "objective": "Descriptive, diagnostic, predictive and prescriptive analytics; basic statistical measures.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-10",
       "weekNumber": 7,
       "title": "Week 7 · 10 Feb",
-      "objective": "Data analytics sectional test plus a short Part A mixed set.",
-      "plannedMinutes": 180
+      "objective": "Data warehouses, OLTP versus OLAP, data cubes, star, snowflake and fact-constellation models.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-02-11",
-      "weekNumber": 8,
-      "title": "Week 8 · 11 Feb",
-      "objective": "Data/network storage and management; DAS, NAS and SAN.",
+      "weekNumber": 7,
+      "title": "Week 7 · 11 Feb",
+      "objective": "Data mining basics and techniques; BI, Decision Support Systems and MIS.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-12",
-      "weekNumber": 8,
-      "title": "Week 8 · 12 Feb",
-      "objective": "Backup, recovery, data lifecycle; high availability, fault tolerance, BCP, DR, RPO and RTO.",
+      "weekNumber": 7,
+      "title": "Week 7 · 12 Feb",
+      "objective": "Big Data 5Vs, data lakes/warehouses and applications.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-13",
-      "weekNumber": 8,
-      "title": "Week 8 · 13 Feb",
-      "objective": "Server/storage/network virtualisation, virtual machines and hypervisors; cloud service and deployment models.",
+      "weekNumber": 7,
+      "title": "Week 7 · 13 Feb",
+      "objective": "ETL versus ELT, data visualisation and data governance; practise interpreting simple analytics scenarios.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-14",
-      "weekNumber": 8,
-      "title": "Week 8 · 14 Feb",
-      "objective": "Government community cloud, MeghRaj/GI Cloud, data sovereignty, AWS/Azure/GCP/OpenStack/VMware, data-centre trends, network storage types and GCC services.",
-      "plannedMinutes": 240
+      "weekNumber": 7,
+      "title": "Week 7 · 14 Feb",
+      "objective": "Data analytics sectional test plus a short Part A mixed set.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-02-15",
       "weekNumber": 8,
       "title": "Week 8 · 15 Feb",
-      "objective": "Cybersecurity fundamentals: CIA, threats, vulnerabilities, risks and security concepts; malware, ransomware, phishing and social engineering.",
+      "objective": "Data/network storage and management; DAS, NAS and SAN.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-16",
       "weekNumber": 8,
       "title": "Week 8 · 16 Feb",
-      "objective": "Botnets, DDoS and password attacks; encryption, hashing, IAM/IDAM, authentication, authorisation, MFA/2FA and access control.",
+      "objective": "Backup, recovery, data lifecycle; high availability, fault tolerance, BCP, DR, RPO and RTO.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-17",
       "weekNumber": 8,
       "title": "Week 8 · 17 Feb",
-      "objective": "Data-centre/cybersecurity foundations test; review cloud and security terminology.",
-      "plannedMinutes": 180
+      "objective": "Server, storage and network virtualization; virtual machines, hypervisors and IaaS/PaaS/SaaS cloud service models.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-02-18",
-      "weekNumber": 9,
-      "title": "Week 9 · 18 Feb",
-      "objective": "Firewalls, IDS/IPS, VPN, endpoint and Wi-Fi security, Zero Trust; SOC, SIEM, incident response, forensics, VAPT and ethical hacking.",
+      "weekNumber": 8,
+      "title": "Week 8 · 18 Feb",
+      "objective": "Government community cloud, MeghRaj/GI Cloud, data sovereignty and GCC services; AWS, Microsoft Azure, GCP, OpenStack and VMware; public, private, hybrid and multi-cloud benefits and challenges; emerging trends including edge computing, green data centres, AI in data-centre operations and Software-Defined Data Centre.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-19",
-      "weekNumber": 9,
-      "title": "Week 9 · 19 Feb",
-      "objective": "CERT-In, NIC-CERT, NCCC, NCIIPC, Cyber Swachhta Kendra, I4C, Cyber Surakshit Bharat and national frameworks.",
+      "weekNumber": 8,
+      "title": "Week 8 · 19 Feb",
+      "objective": "Cybersecurity fundamentals: Confidentiality, Integrity and Availability (CIA) principles, threats, vulnerabilities, risks and security concepts; malware, ransomware, phishing and social engineering.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-20",
-      "weekNumber": 9,
-      "title": "Week 9 · 20 Feb",
-      "objective": "IT Act 2000, DPDP Act, National Cyber Security Policy and international frameworks; cybersecurity best practices and cyber hygiene.",
+      "weekNumber": 8,
+      "title": "Week 8 · 20 Feb",
+      "objective": "Botnets, DDoS and password attacks; encryption, hashing, IAM/IDAM, authentication, authorisation, MFA/2FA and access control.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-21",
-      "weekNumber": 9,
-      "title": "Week 9 · 21 Feb",
-      "objective": "Data-centre security: IAM, encryption, network security, Zero Trust, monitoring, logging and auditing; OWASP Top 10, secure coding, PKI and certificates.",
-      "plannedMinutes": 240
+      "weekNumber": 8,
+      "title": "Week 8 · 21 Feb",
+      "objective": "Data-centre/cybersecurity foundations test; review cloud and security terminology.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-02-22",
       "weekNumber": 9,
       "title": "Week 9 · 22 Feb",
-      "objective": "e-Governance concepts, objectives, benefits, good-governance principles, digital transformation, Digital India and service-delivery framework.",
+      "objective": "Firewalls, IDS/IPS, VPN, endpoint and Wi-Fi security, and Zero Trust security; SOC, SIEM, incident response, digital forensics, VAPT and ethical hacking.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-23",
       "weekNumber": 9,
       "title": "Week 9 · 23 Feb",
-      "objective": "G2G/G2C/G2B/G2E/B2C models; online service delivery and grievance redressal; IT governance, government IT/ITeS policies and COBIT 2019.",
+      "objective": "CERT-In, NIC-CERT, NCCC, NCIIPC, Cyber Swachhta Kendra, I4C, Cyber Surakshit Bharat and national cyber security frameworks.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-24",
       "weekNumber": 9,
       "title": "Week 9 · 24 Feb",
-      "objective": "Cybersecurity/e-Governance sectional test; write a one-page incident-response and e-Governance concept recall sheet.",
-      "plannedMinutes": 180
+      "objective": "IT Act 2000, DPDP Act, National Cyber Security Policy and international cyber security frameworks; cyber best practices, password management, email and internet security, secure remote access, mobile security, cyber hygiene, security awareness, KPIs and digital certificates.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-02-25",
-      "weekNumber": 10,
-      "title": "Week 10 · 25 Feb",
-      "objective": "Digital government platforms, APIs/API gateways, EDI, interoperability, data exchange/integration and collaborative platforms.",
+      "weekNumber": 9,
+      "title": "Week 9 · 25 Feb",
+      "objective": "Data-centre security: IAM, encryption, network security fundamentals, Zero Trust architecture, monitoring, logging and auditing; OWASP Top 10, secure coding practices, PKI architecture, digital certificates and the security-awareness lifecycle.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-26",
-      "weekNumber": 10,
-      "title": "Week 10 · 26 Feb",
-      "objective": "Smart governance: cities, villages, digital public services, DPI, e-Health, e-Education, e-Employment, e-Agriculture, GIS and citizen-centric delivery.",
+      "weekNumber": 9,
+      "title": "Week 9 · 26 Feb",
+      "objective": "e-Governance concepts, objectives and benefits; principles of good governance, digital transformation, the Digital India Programme and the e-Governance service-delivery framework.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-27",
-      "weekNumber": 10,
-      "title": "Week 10 · 27 Feb",
-      "objective": "UPI, AePS, NETC, Aadhaar, DigiLocker, Entity Locker, eSign, digital signatures, digital libraries and DPI.",
+      "weekNumber": 9,
+      "title": "Week 9 · 27 Feb",
+      "objective": "G2G/G2C/G2B/G2E/B2C models; online service delivery and grievance redressal; IT governance principles, government IT/ITeS policies and COBIT 2019.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-02-28",
-      "weekNumber": 10,
-      "title": "Week 10 · 28 Feb",
-      "objective": "Open Government Data, privacy/data protection basics, accessibility/inclusion, IndEA, MDDS, Open API policy and ServicePlus.",
-      "plannedMinutes": 240
+      "weekNumber": 9,
+      "title": "Week 9 · 28 Feb",
+      "objective": "Cybersecurity/e-Governance sectional test; write a one-page incident-response and e-Governance concept recall sheet.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-03-01",
       "weekNumber": 10,
       "title": "Week 10 · 01 Mar",
-      "objective": "National e-Governance ecosystem: NeGP, NeGD and MeitY initiatives; MMPs, e-Kranti, UMANG, DigiLocker, Aadhaar, e-Sign, API Setu, BharatNet, ONDC and MeghRaj/GI Cloud.",
+      "objective": "Digital government platforms, APIs and API gateways, EDI, system interoperability, data exchange and integration, and collaborative digital platforms.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-02",
       "weekNumber": 10,
       "title": "Week 10 · 02 Mar",
-      "objective": "Gujarat initiatives: Digital Gujarat, eGram Vishwagram, IFMS, SWAGAT, AnyROR, eOlakh, eSarkar, GSWAN, Gujarat State Data Centre, RoW Gujarat Portal, Jan Seva Kendra and iKhedut; policies and organisations.",
+      "objective": "Smart governance: smart cities, smart villages, digital public services, DPI, e-Health, e-Education, e-Employment, e-Agriculture, GIS applications and citizen-centric service delivery.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-03",
       "weekNumber": 10,
       "title": "Week 10 · 03 Mar",
-      "objective": "e-Governance / initiatives sectional test; practise matching each scheme, platform and organisation to its role.",
-      "plannedMinutes": 180
+      "objective": "UPI, AePS, NETC, Aadhaar, DigiLocker, Entity Locker, eSign, digital signatures, digital libraries and DPI.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-03-04",
-      "weekNumber": 11,
-      "title": "Week 11 · 04 Mar",
-      "objective": "Artificial Intelligence: fundamentals, types, applications, governance, responsible AI, AI agents, agentic AI and explainable AI.",
+      "weekNumber": 10,
+      "title": "Week 10 · 04 Mar",
+      "objective": "Open Government Data, privacy and data-protection basics, accessibility and inclusive digital services, IndEA, Metadata and Data Standards (MDDS), Open API policy and ServicePlus.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-05",
-      "weekNumber": 11,
-      "title": "Week 11 · 05 Mar",
-      "objective": "Generative AI: LLMs, prompt engineering, applications, limitations and responsible use.",
+      "weekNumber": 10,
+      "title": "Week 10 · 05 Mar",
+      "objective": "National e-Governance ecosystem: NeGP, NeGD and MeitY initiatives; MMPs, e-Kranti, UMANG, DigiLocker, Aadhaar, e-Sign, API Setu, BharatNet, ONDC and MeghRaj/GI Cloud; digital inclusion and citizen-centric digital services.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-06",
-      "weekNumber": 11,
-      "title": "Week 11 · 06 Mar",
-      "objective": "Machine learning fundamentals, learning techniques, algorithms and applications.",
+      "weekNumber": 10,
+      "title": "Week 10 · 06 Mar",
+      "objective": "Gujarat digital initiatives: Digital Gujarat Portal, eGram Vishwagram, IFMS, SWAGAT, AnyROR, eOlakh, eSarkar, GSWAN, Gujarat State Data Centre, RoW Gujarat Portal, Jan Seva Kendra and iKhedut; Gujarat IT/ITeS Policy 2022-27, Gujarat Science, Technology and Innovation Policy, National AI Mission and emerging technology initiatives; organisations MeitY, NIC, NeGD, CERT-In, C-DAC, STPI, DST, DIT and GIL.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-07",
-      "weekNumber": 11,
-      "title": "Week 11 · 07 Mar",
-      "objective": "Blockchain: distributed ledger, smart contracts, consensus, cryptography and applications.",
-      "plannedMinutes": 240
+      "weekNumber": 10,
+      "title": "Week 10 · 07 Mar",
+      "objective": "e-Governance / initiatives sectional test; practise matching each scheme, platform and organisation to its role.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-03-08",
       "weekNumber": 11,
       "title": "Week 11 · 08 Mar",
-      "objective": "IoT architecture, sensors, communication protocols, edge computing and smart applications.",
+      "objective": "Artificial Intelligence: fundamentals, types, applications, AI governance, responsible AI, AI agents, agentic AI and explainable AI.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-09",
       "weekNumber": 11,
       "title": "Week 11 · 09 Mar",
-      "objective": "Compare AI/GenAI/ML, blockchain and IoT; make short recall diagrams and solve mixed questions.",
+      "objective": "Generative AI: Large Language Models, prompt engineering, applications, limitations and responsible use.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-10",
       "weekNumber": 11,
       "title": "Week 11 · 10 Mar",
-      "objective": "Emerging-technology sectional test; log weak concepts for Week 12 review.",
-      "plannedMinutes": 180
+      "objective": "Machine learning fundamentals, learning techniques, algorithms and applications.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-03-11",
-      "weekNumber": 12,
-      "title": "Week 12 · 11 Mar",
-      "objective": "HPC/supercomputing, concepts, National Supercomputing Mission and applications.",
+      "weekNumber": 11,
+      "title": "Week 11 · 11 Mar",
+      "objective": "Blockchain: distributed ledger, smart contracts, consensus mechanisms, cryptography and applications.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-12",
-      "weekNumber": 12,
-      "title": "Week 12 · 12 Mar",
-      "objective": "Quantum computing, fundamentals, qubits, quantum communication/cryptography, National Quantum Mission and applications.",
+      "weekNumber": 11,
+      "title": "Week 11 · 12 Mar",
+      "objective": "IoT architecture, sensors, communication protocols, edge computing and smart applications.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-13",
-      "weekNumber": 12,
-      "title": "Week 12 · 13 Mar",
-      "objective": "Spatial computing: GIS, digital twins, AR, VR, MR and applications.",
+      "weekNumber": 11,
+      "title": "Week 11 · 13 Mar",
+      "objective": "Compare AI/GenAI/ML, blockchain and IoT; make short recall diagrams and solve mixed questions.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-14",
-      "weekNumber": 12,
-      "title": "Week 12 · 14 Mar",
-      "objective": "Edge computing, robotics, 5G/6G, digital identity and future technology trends.",
-      "plannedMinutes": 240
+      "weekNumber": 11,
+      "title": "Week 11 · 14 Mar",
+      "objective": "Emerging-technology sectional test; log weak concepts for Week 12 review.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-03-15",
       "weekNumber": 12,
       "title": "Week 12 · 15 Mar",
-      "objective": "Federated learning and privacy-enhancing technologies; review all 11 Emerging Technologies subtopics.",
+      "objective": "HPC/supercomputing, concepts, National Supercomputing Mission and applications.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-16",
       "weekNumber": 12,
       "title": "Week 12 · 16 Mar",
-      "objective": "Current trends and recent ICT advances; update the current-affairs/ICT examples and revisit any unfinished syllabus details.",
+      "objective": "Quantum computing: fundamentals, qubits, quantum communication and quantum cryptography, National Quantum Mission and applications.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-17",
       "weekNumber": 12,
       "title": "Week 12 · 17 Mar",
-      "objective": "First full-syllabus mock (210 questions, using the official duration if available); analyse errors and rank weak areas.",
-      "plannedMinutes": 180
+      "objective": "Spatial computing: GIS, digital twins, Augmented Reality, Virtual Reality, Mixed Reality and applications.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-03-18",
-      "weekNumber": 13,
-      "title": "Week 13 · 18 Mar",
-      "objective": "Part A reasoning: all 20 listed subtopics; practise mixed timed questions.",
+      "weekNumber": 12,
+      "title": "Week 12 · 18 Mar",
+      "objective": "Edge computing, robotics, 5G/6G, digital identity and future technology trends.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-19",
-      "weekNumber": 13,
-      "title": "Week 13 · 19 Mar",
-      "objective": "Quantitative aptitude: all 15 numbered subtopics, including geometry/mensuration details.",
+      "weekNumber": 12,
+      "title": "Week 12 · 19 Mar",
+      "objective": "Federated learning and privacy-enhancing technologies; review all 11 Emerging Technologies subtopics.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-20",
-      "weekNumber": 13,
-      "title": "Week 13 · 20 Mar",
-      "objective": "Constitution and comprehension; practise both Gujarati and English passages.",
+      "weekNumber": 12,
+      "title": "Week 12 · 20 Mar",
+      "objective": "Current trends and recent ICT advances; update the current-affairs/ICT examples and revisit any unfinished syllabus details.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-21",
-      "weekNumber": 13,
-      "title": "Week 13 · 21 Mar",
-      "objective": "Programming, data structures and software engineering; trace algorithms and redraw UML/SDLC concepts.",
-      "plannedMinutes": 240
+      "weekNumber": 12,
+      "title": "Week 12 · 21 Mar",
+      "objective": "First full-syllabus mock (210 questions, using the official duration if available); analyse errors and rank weak areas.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-03-22",
       "weekNumber": 13,
       "title": "Week 13 · 22 Mar",
-      "objective": "Application development, databases and licences; practise SQL, APIs and architecture comparisons.",
+      "objective": "Part A reasoning: all 20 listed subtopics; practise mixed timed questions.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-23",
       "weekNumber": 13,
       "title": "Week 13 · 23 Mar",
-      "objective": "Networks and data analytics; redraw OSI/network diagrams and revise analytics workflows.",
+      "objective": "Quantitative aptitude: all 15 numbered subtopics, including geometry/mensuration details.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-24",
       "weekNumber": 13,
       "title": "Week 13 · 24 Mar",
-      "objective": "Second full-syllabus mock; compare score and error categories with 17 March.",
-      "plannedMinutes": 180
+      "objective": "Constitution and comprehension; practise both Gujarati and English passages.",
+      "plannedMinutes": 240
     },
     {
       "date": "2027-03-25",
-      "weekNumber": 14,
-      "title": "Week 14 · 25 Mar",
-      "objective": "Data centre and cybersecurity: revise every nested detail, security framework, control and acronym.",
+      "weekNumber": 13,
+      "title": "Week 13 · 25 Mar",
+      "objective": "Programming, data structures and software engineering; trace algorithms and redraw UML/SDLC concepts.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-26",
-      "weekNumber": 14,
-      "title": "Week 14 · 26 Mar",
-      "objective": "e-Governance and central/Gujarat initiatives: recall platforms, policies, organisations and use cases.",
+      "weekNumber": 13,
+      "title": "Week 13 · 26 Mar",
+      "objective": "Application development, databases and licences; practise SQL, APIs and architecture comparisons.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-27",
-      "weekNumber": 14,
-      "title": "Week 14 · 27 Mar",
-      "objective": "Emerging technologies and current ICT trends; consolidate comparison tables and current examples.",
+      "weekNumber": 13,
+      "title": "Week 13 · 27 Mar",
+      "objective": "Networks and data analytics; redraw OSI/network diagrams and revise analytics workflows.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-28",
-      "weekNumber": 14,
-      "title": "Week 14 · 28 Mar",
-      "objective": "Part A mixed sectional test; repair the three weakest Part A areas.",
-      "plannedMinutes": 240
+      "weekNumber": 13,
+      "title": "Week 13 · 28 Mar",
+      "objective": "Second full-syllabus mock; compare score and error categories with 21 March.",
+      "plannedMinutes": 180
     },
     {
       "date": "2027-03-29",
       "weekNumber": 14,
       "title": "Week 14 · 29 Mar",
-      "objective": "Part B mixed sectional test; repair the three weakest Part B areas.",
+      "objective": "Data centre and cybersecurity: revise every nested detail, security framework, control and acronym.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-30",
       "weekNumber": 14,
       "title": "Week 14 · 30 Mar",
-      "objective": "Third full-syllabus mock; use official timing/marking if available, then review only high-value errors.",
+      "objective": "e-Governance and central/Gujarat initiatives: recall platforms, policies, organisations and use cases.",
       "plannedMinutes": 240
     },
     {
       "date": "2027-03-31",
       "weekNumber": 14,
       "title": "Week 14 · 31 Mar",
+      "objective": "Emerging technologies and current ICT trends; consolidate comparison tables and current examples.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-04-01",
+      "weekNumber": 14,
+      "title": "Week 14 · 01 Apr",
+      "objective": "Part A mixed sectional test; repair the three weakest Part A areas.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-04-02",
+      "weekNumber": 14,
+      "title": "Week 14 · 02 Apr",
+      "objective": "Part B mixed sectional test; repair the three weakest Part B areas.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-04-03",
+      "weekNumber": 14,
+      "title": "Week 14 · 03 Apr",
+      "objective": "Third full-syllabus mock; use official timing/marking if available, then review only high-value errors.",
+      "plannedMinutes": 240
+    },
+    {
+      "date": "2027-04-04",
+      "weekNumber": 14,
+      "title": "Week 14 · 04 Apr",
       "objective": "Light final review: error log, formulas, definitions, diagrams, current-affairs notes and sleep/rest. Do not start a large new topic.",
       "plannedMinutes": 120
     }

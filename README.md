@@ -63,7 +63,7 @@ Use secrets from your hosting provider for SMTP credentials. Do not commit `.env
 
 ## Data and privacy
 
-- The reference syllabus and the 24 December 2026–31 March 2027 roadmap live under `reference/`.
+- The reference syllabus and the 28 December 2026–4 April 2027 roadmap live under `reference/`.
 - `scripts/import-reference-data.py` is the reproducible source-to-JSON importer.
 - `prisma/seed.ts` loads the generated syllabus hierarchy and roadmap into the database.
 - Study notes, attendance, timer records, revisions, mock tests, and reports are private to their owner.
